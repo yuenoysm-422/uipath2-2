@@ -1,0 +1,1338 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable1" xmlns:sd3="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugade="clr-namespace:UiPath.GSuite.Activities.Drive.Enums;assembly=UiPath.GSuite.Activities" xmlns:ugam="clr-namespace:UiPath.GSuite.Activities.Models;assembly=UiPath.GSuite.Activities" xmlns:ugsm="clr-namespace:UiPath.GSuite.Sheets.Models;assembly=UiPath.GSuite" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:usau="clr-namespace:UiPath.Shared.Activities.Utils;assembly=UiPath.GSuite.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Sheets.Enums</x:String>
+      <x:String>UiPath.GSuite.Activities.Models</x:String>
+      <x:String>UiPath.GSuite.Sheets.Enums</x:String>
+      <x:String>UiPath.GSuite.Sheets.Models</x:String>
+      <x:String>UiPath.GSuite.Activities.Drive.Enums</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.GSuite.Drive.Models</x:String>
+      <x:String>UiPath.GSuite.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Mail.Enums</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Enums</x:String>
+      <x:String>UiPath.Mail.SMTP.Activities</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1281,671" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="s:DateTime" Name="date開始日">
+        <Variable.Default>
+          <Literal x:TypeArguments="s:DateTime" Value="2025-10-01" />
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="int_データ数" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Flowchart DisplayName="フローチャート" sap:VirtualizedContainerService.HintSize="600,648" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+      <Flowchart.Variables>
+        <Variable x:TypeArguments="x:String" Name="strエラーメッセージ" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt発注データ" />
+        <Variable x:TypeArguments="x:Boolean" Name="isログイン可否" />
+        <Variable x:TypeArguments="x:String" Name="str_発注データパス" />
+        <Variable x:TypeArguments="x:String" Name="str_照合excelパス" />
+        <Variable x:TypeArguments="x:String" Name="str_請求書データパス" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_発注データ" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_請求書データ" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_データ照合" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_データ照合_要確認" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_データ照合_問題無し" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_検収入力" />
+        <Variable x:TypeArguments="s:DateTime" Name="datetime_今月1日" />
+        <Variable x:TypeArguments="x:String" Name="str_検収済み" />
+        <Variable x:TypeArguments="sd2:DataTable1" Name="dt_アプリデータ" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="int_データ行" />
+        <Variable x:TypeArguments="sd3:DataTable" Name="dt_請求書データ計算用" />
+        <Variable x:TypeArguments="x:String" Name="str_前月1日" />
+        <Variable x:TypeArguments="s:DateTime" Name="date_今月1日" />
+        <Variable x:TypeArguments="x:String" Name="str_前月末日" />
+      </Flowchart.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <av:Point x:Key="ShapeLocation">275,35</av:Point>
+          <av:Size x:Key="ShapeSize">50,50</av:Size>
+          <av:PointCollection x:Key="ConnectorLocation">300,85 300,115 140,115 140,145</av:PointCollection>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Flowchart.StartNode>
+        <x:Reference>__ReferenceID6</x:Reference>
+      </Flowchart.StartNode>
+      <FlowStep sap2010:WorkflowViewState.IdRef="FlowStep_1">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">245,145</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+            <av:PointCollection x:Key="ConnectorLocation">355,180 405,180</av:PointCollection>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="前準備" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:MultipleAssign DisplayName="複数代入" sap:VirtualizedContainerService.HintSize="479,294" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+            <ui:MultipleAssign.AssignOperations>
+              <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[str_照合excelパス]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">["C:\Users\y.ueno\Documents\DX化参考書類\請求データ照合excel.xlsx"]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[str_発注データパス]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">["C:\Users\y.ueno\Documents\DX化参考書類\検収済み一覧　４月分.xlsx"]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[str_請求書データパス]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">C:\Users\y.ueno\Documents\DX化参考書類\請求データ.csv</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[str_前月1日]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">[Today.AddMonths(-1).ToString("yyyy/MM/01")]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="s:DateTime">[date_今月1日]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="s:DateTime">[CDate(Today.ToString("yyyy/MM/01"))]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
+                  <ui:AssignOperation.To>
+                    <OutArgument x:TypeArguments="x:String">[str_前月末日]</OutArgument>
+                  </ui:AssignOperation.To>
+                  <ui:AssignOperation.Value>
+                    <InArgument x:TypeArguments="x:String">[date_今月1日.AddDays(-1).ToString("yyyy/MM/dd")]</InArgument>
+                  </ui:AssignOperation.Value>
+                </ui:AssignOperation>
+              </scg:List>
+            </ui:MultipleAssign.AssignOperations>
+          </ui:MultipleAssign>
+        </Sequence>
+        <FlowStep.Next>
+          <FlowStep x:Name="__ReferenceID2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:Point x:Key="ShapeLocation">405,145</av:Point>
+                <av:Size x:Key="ShapeSize">110,70</av:Size>
+                <av:PointCollection x:Key="ConnectorLocation">460,215 460,245 300,245 300,275</av:PointCollection>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Sequence DisplayName="納入予定表出力" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_31">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:Comment DisplayName="コメント" sap:VirtualizedContainerService.HintSize="622,108" sap2010:WorkflowViewState.IdRef="Comment_1" Text="エラーメッセージが出やすいので、各画面の遷移間や表示中は長めに待機時間をとること。" />
+              <ui:Comment DisplayName="コメント" sap:VirtualizedContainerService.HintSize="622,167" sap2010:WorkflowViewState.IdRef="Comment_2" Text="アプリケーションを使用からEUC Toolを呼び出すとエラー（予期しないエラーが発生しました、画面が出ていないのにボタンを押そうとするからか？）が出るので、デスクトップアイコンをダブルクリックして開く" />
+              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="EUC Toolを起動" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="622,597" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="4a690ef4-41c6-4a36-bbd6-a82f8a98427f" Version="V2">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="450,292" sap2010:WorkflowViewState.IdRef="Sequence_32">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="クリック 'EUC Tool'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,226" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="4a690ef4-41c6-4a36-bbd6-a82f8a98427f" Version="V4">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CVScreenId="7097cb0c-af42-4c38-a5fc-a1f4332bd607" ContentHash="2FTREGH6UEq2-MfUKFuC0A" CvElementArea="124, 989, 131, 93" CvTextArea="158, 1061, 62, 15" CvTextArgument="BUC Tool" CvType="Button" DesignTimeRectangle="127, 994, 126, 87" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='SysListView32' title='FolderView' /&gt;&lt;ctrl name='デスクトップ' role='list' /&gt;&lt;ctrl name='EUC Tool' role='list item' /&gt;" Guid="8be361c1-b0a6-44fc-bc80-8d93c0b7ed6c" InformativeScreenshot="f13aa20567323d616d086ab0467bea48.png" Reference="aTUKfTl87kq-2WjXj9bMtA/hJ4tY-ln0U6nDf40KIJelA" ScopeSelectorArgument="&lt;wnd app='explorer.exe' cls='Progman' title='Program Manager' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                        </uix:NClick.Target>
+                        <uix:NClick.VerifyOptions>
+                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionOptions.Retry>
+                            <uix:VerifyExecutionOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionOptions.Timeout>
+                          </uix:VerifyExecutionOptions>
+                        </uix:NClick.VerifyOptions>
+                      </uix:NClick>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.OCREngine>
+                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                    <ActivityFunc.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                    </ActivityFunc.Argument>
+                  </ActivityFunc>
+                </uix:NApplicationCard.OCREngine>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="0, -481, 3200, 1561" ContentHash="T2FbVrDeYU-a6IiUpR0iLQ" FilePath="C:\Windows\explorer.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAeLSURBVFhH7dh5UJT3HcfxxwMVAblsrI1pY/CgggqCIIcKoqlNeiW9TNI20ZioiUbrEU20hloTa7xyzKSHqdhG8Uin0zrIfS03y82ynKLETmfyRyELE649eHd+z/Os7C7L5fFPJ8/Md4YZdvZ58f189rfPIElfXf/vV1uCFNOWILW1JUiMY8TrX3B8rwdy3QXOdt5zfL/7fjm56XjnwW7SyQ3HO4a2BCnI8X3v23XrnMTNcxKtf3kwI95b3EOMkz+ONuvvxWvFfCzRKuasZGj9sxQvtZyVaPiThP6PEvo/jH++0KzH0rgLWvZCy25o3gVNO6FpOzS9Ag1boeFlaHgR6jeC/nnQ/xLqngXdBtD9HHQ/hZqnoeZHUPMDqHoSS/k6OpLm90lVH0oUnJDQHJfIOTa2qTnvR/Ony+ir2w4t+6DhJfWGP1NupvsJ1P4Yap+G2qfUG4v5oQKo/j5Ufw+qn4SqJ6Dqu1C1Hqq+A5WPQ+U6eSzaWKTPc55i4LOTcPsM3D4Nt8XPJ+Cz49B2DNrehrajcOsI3IyHm4eh9RDceFPZkv45JzBH3Giw9SpMxVWshYo4eSTLraPQsgead0DzdmWaXoWmbdAk4tmiRrTZJqZnoU5EI2AqrtbZ1pzAHHGVtluzwtZARSyUxyBxYy80bIKGjVD/AtQ/D/W/Unqi/4WyIRn0DNRtUEbujePWnMBqBGyYrQ0LWwPlCo7y1UhDYPW2sOeUbllxo8KG2doIPRuMc3BrAkb5KihbiaTAnGzNFnYnznH2rNqxZza4UWDKRAngSHEKmA3uAfVMgdniokEbyYA2AskeNp44BUzMvffMHhYF2ggGSlcwUBomgGOJU4WNtLV76JkMKxOwSBUWzkDJcgZKQpGGhw23Ncc4rbDRtuYMpvTMGqcCC5NhluIQLMXBAng3PXOytRFhYobvmQwrFbDlDMiwZViKgrAULUUaNk67no01TgGzwY2xZ0qcVliwDLMULsFcGCiA99qzsR4bNj3T2vdMhhXbwhZjLgjAXLAIyfnW7lfPRopzsGdKnEuwyLBAGWbO/zbm/IUC6Ozr6W575mRr2sihcTr0TIYVCliACvPHlLcAU958pGG35jROJz0bsjXbOB17psbp0DMlTitsoQwzaeZh0jwmgMPDBirXYyl/XH54NJevxVwWh7lsDeayWMxlMZi1qzFrV2HWrsRcGq1OJOaSCEwl4ZiKwzAVLcdUFIKxMBhjYRDGgqUYCxZjzF+MKV/pmQzLF7AFKswPU+5cjLmPIg339SRgRu06ekvi+LIwlq78GLryV9OVv4quvJV05UUro4miSxNJlyaCrtxwOnPD6MwJpTMnhM7sYAxZQRiylmLIXIIhMxBDRgCGjEV0ZfrTne1Pv2YhRo2I0wp7TIYZc76FMecRARzaM7Gx/tI4DHkx/DslmsZ/rKD+7+Hor4oJQ391OfqroeivhqC/ugz9lWD0V4Kou7yUusuLqbsUSN2lAHSJi9Al+qNLXIju4gJ0F+ejuzCPuot+NF324z/X/OhMn0dvtkDZwr6JMXsO/dkPIzn2bKBiHUbtWgyaGKoSwzn4cTxzP6pn5oe3lPngJr7vt+JzpgWf0814n2zC+0QjXscb8Pq9Hs9jdcx4W8eMo7V4HKnG47dVuMdX4n64ArfflDH9oJbpb5Yy61A2+09tpfnSI3SmPUpf9iDMmP0w/VnfoD/r6wJo/+m0lMXRUxTL7eQodp19dwjM98wNfE634H1Khb0rYPUyzPMdFfa7GgdYOW6HymSY6xsluB4oZtrrRUzbV8CBk5v5/NocujPm0J81COvPnEV/5kNIjseG+ACIntV/Gsbcj/QyToa9p8B8TomtqbDjAqbH8x2xNRV2pBr3+Crc37KBHdQ6wAqZureAqbvz8N2Xwq0rs+lKm01f5uw7sL6Mr9GX4SuA1mNDeQwylcbwRU40uiuh+IqtCZiIU4ZZ46zHU8Qpw3TMUGHy1t6qxO1wuV2crgdKmLbfBrYnnym/1jBlVy4ur+XQkvgQhuRZ9GYMwvrSfehL90ZyPM9MpavoyI6kJnEZPnKcgzDvTZfwfuLEPY3HMwkKbGcOLjuymbw9i+YLMzFcn0lP+sw7sL40T3rTZgig/UFrLF5JR1YENYlBQ3rmtfE+ADecw+U1BTb51Uwmbcug8RMfOpJ86EkTMC96BS7Vg95UdyTHbwFjcRQdWWHUJC512jNrnHd6JuJUezb9DRFnsX2cu/PkOF12KnFO3qHCXslg0rZ0Jm5JpfFvXnRc86Q7dRDWm+JGT4qrANo/BhmLVtCeGUr1xUClZ86ODbln9seG6JmrgL3uvGdKnLawNCa+nMqEl5Jp/KsH7dc86E5RYL0prvQkT6MneSoSZdEG28eg/sIw2jOCqb4QMAhzcmxMP6TCxKdzv/rptMLE1qw9s4sznYlbrbAUJmy+jrQpiYbz7rT/y43u5Ol3YD3XXei5PtkgoY2MH9BGGKyPQf0FIfw3PYiqT/xtjo3K0Y+NPfkOcdrAxNYEbIsVloz0ooIT03jelfZ/uvLldQGbImD0JE0ydCdNiHf8b9xX13iv/wH5vVjRa+ZU+QAAAABJRU5ErkJggg==" InformativeScreenshot="9d7baed8bea4601d660725a645023768.png" Reference="aTUKfTl87kq-2WjXj9bMtA/XYWCABzkjk-leRMTEsrbZg" Selector="&lt;wnd app='explorer.exe' cls='Progman' title='Program Manager' /&gt;" Version="V2" />
+                </uix:NApplicationCard.TargetApp>
+              </uix:NApplicationCard>
+              <Delay DisplayName="待機" Duration="00:00:10" sap:VirtualizedContainerService.HintSize="622,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+              <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="EUC Tool作業" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="622,3822" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" OpenMode="IfNotOpen" ScopeGuid="7100e596-b226-4a9f-8ae7-fcdad9b3a39a" Version="V2">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="588,3526" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence DisplayName="「納入予定表」画面を開く" sap:VirtualizedContainerService.HintSize="554,561" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="ダブルクリック '購買'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,233" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7100e596-b226-4a9f-8ae7-fcdad9b3a39a" Version="V4">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable CVScreenId="558cbc8c-d504-4238-a270-c40498528088" ContentHash="O6aaHcOhNEeHeU94Ex-gNA" CvTextArea="156, 190, 22, 18" CvTextArgument="DX" CvType="Text" DesignTimeRectangle="125, 145, 20, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='Panel2' /&gt;&lt;wnd ctrlname='trvInfo' /&gt;&lt;ctrl name='DX' role='outline item' /&gt;" Guid="a5640663-a8a7-4af3-a141-a48ec08aedac" InformativeScreenshot="97b5f4f3a91d5af646a0fa2268d1c516.png" Reference="aTUKfTl87kq-2WjXj9bMtA/paj7waRzTkyWovnLA2Z2IQ" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUC_Menu' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                        <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="クリック '要素 '納入予定表''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,226" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7100e596-b226-4a9f-8ae7-fcdad9b3a39a" Version="V4">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="160, 209, 100, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='Panel2' /&gt;&lt;wnd ctrlname='trvInfo' /&gt;&lt;ctrl name='請求書確認用' role='outline item' /&gt;" Guid="c7b370b8-3e48-444c-938f-910f141532e9" InformativeScreenshot="01be97e692a0667f9563d05e6607d48a.png" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUC_Menu' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                      </Sequence>
+                      <Delay DisplayName="納入予定表の画面切り替わるので10s待機" Duration="00:00:10" sap:VirtualizedContainerService.HintSize="554,127" sap2010:WorkflowViewState.IdRef="Delay_2">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Delay>
+                      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="EUC Tool 納入予定表" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="554,2772" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" ScopeGuid="e5d4108c-67c6-422b-af34-a62e8a540aff" Version="V2">
+                        <uix:NApplicationCard.Body>
+                          <ActivityAction x:TypeArguments="x:Object">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="520,2470" sap2010:WorkflowViewState.IdRef="Sequence_36">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <Sequence DisplayName="納期を入れて表示ボタンを押す" sap:VirtualizedContainerService.HintSize="486,920" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 'または'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,296" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="e5d4108c-67c6-422b-af34-a62e8a540aff" Text="[str_前月1日]" Version="V4">
+                                  <uix:NTypeInto.Target>
+                                    <uix:TargetAnchorable CVScreenId="937f6cd7-0bc7-4eb7-8baf-bc1c35383e3c" ContentHash="jz06HT7tdEOOVnwlQRYUVA" CvElementArea="229, 140, 122, 24" CvType="InputBox" DesignTimeRectangle="230, 141, 120, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='ToolStripContainer1' /&gt;&lt;wnd ctrlname='Panel1' /&gt;&lt;wnd ctrlname='pnl_Search' /&gt;&lt;wnd ctrlname='ctrUC001Search' /&gt;&lt;wnd ctrlname='Date1' /&gt;" Guid="d21ee670-8e6e-44ed-8e6a-3011f408db54" InformativeScreenshot="56de9712df713ce5f630b851c6cd8e16.png" Reference="aTUKfTl87kq-2WjXj9bMtA/2Ob02pjliESY79h7rqKvyA" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUCSK00100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                                  </uix:NTypeInto.Target>
+                                  <uix:NTypeInto.VerifyOptions>
+                                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                    </uix:VerifyExecutionTypeIntoOptions>
+                                  </uix:NTypeInto.VerifyOptions>
+                                </uix:NTypeInto>
+                                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 'ラベル'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,296" sap2010:WorkflowViewState.IdRef="NTypeInto_6" ScopeIdentifier="e5d4108c-67c6-422b-af34-a62e8a540aff" Text="[str_前月末日]" Version="V4">
+                                  <uix:NTypeInto.Target>
+                                    <uix:TargetAnchorable CVScreenId="e33144a8-d733-41b7-b6c1-850cd60d334f" ContentHash="I3TAQrDFrEu2bSasoASb4Q" CvElementArea="371, 140, 123, 24" CvType="InputBox" DesignTimeRectangle="373, 141, 120, 22" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='ToolStripContainer1' /&gt;&lt;wnd ctrlname='Panel1' /&gt;&lt;wnd ctrlname='pnl_Search' /&gt;&lt;wnd ctrlname='ctrUC001Search' /&gt;&lt;wnd ctrlname='Date2' /&gt;" Guid="0d2b0b2e-1f2e-4778-8b8e-32dcdcacc3f6" InformativeScreenshot="ee8f8170c92e0086f56797908e6fe066.png" Reference="aTUKfTl87kq-2WjXj9bMtA/22IROcZUW02oiaQdPcHG5w" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUCSK00100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="e33144a8-d733-41b7-b6c1-850cd60d334f" CvTextArea="353, 144, 14, 12" CvTextArgument="~" CvType="Text" DesignTimeRectangle="353, 145, 17, 17" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlname='ToolStripContainer1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='Panel1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='pnl_Search' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='ctrUC001Search' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='lblKThru' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='～' /&gt;" Guid="d3cfa44d-e41f-42ac-9c9a-fbf3055b7ce7" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset X="3" />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NTypeInto.Target>
+                                  <uix:NTypeInto.VerifyOptions>
+                                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                    </uix:VerifyExecutionTypeIntoOptions>
+                                  </uix:NTypeInto.VerifyOptions>
+                                </uix:NTypeInto>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック '表 示'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,226" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e5d4108c-67c6-422b-af34-a62e8a540aff" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="e33144a8-d733-41b7-b6c1-850cd60d334f" ContentHash="qEqlMfYqkkSsNoA6LQyJ3Q" CvElementArea="701, 55, 52, 53" CvType="Button" DesignTimeRectangle="706, 56, 44, 51" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='ToolStripContainer1' /&gt;&lt;wnd ctrlname='tbr_ToolBar' /&gt;&lt;ctrl name='ToolStrip1' role='tool bar' /&gt;&lt;ctrl name=' 表 示 ' role='push button' /&gt;" Guid="11ccb20a-cef6-4d74-b2d9-7294a0c1b8a1" InformativeScreenshot="1bcc968a0c2908ea0c7968d59783c98b.png" Reference="aTUKfTl87kq-2WjXj9bMtA/YzFKYRFCY0ynn-UBU3Q07Q" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUCSK00100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                                  </uix:NClick.Target>
+                                  <uix:NClick.VerifyOptions>
+                                    <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                      <uix:VerifyExecutionOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionOptions.Retry>
+                                      <uix:VerifyExecutionOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionOptions.Timeout>
+                                    </uix:VerifyExecutionOptions>
+                                  </uix:NClick.VerifyOptions>
+                                </uix:NClick>
+                              </Sequence>
+                              <Delay DisplayName="表示が終わるまで10s待機" Duration="00:00:10" sap:VirtualizedContainerService.HintSize="486,127" sap2010:WorkflowViewState.IdRef="Delay_3">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Delay>
+                              <Sequence DisplayName="エキスポート" sap:VirtualizedContainerService.HintSize="486,1159" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック 'エクスポート'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,233" sap2010:WorkflowViewState.IdRef="NClick_13" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e5d4108c-67c6-422b-af34-a62e8a540aff" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="83a93c9e-e849-4c03-8e81-d81d61abcc46" ContentHash="w4vJuPcvokCC_Di1WV3JWA" CvTextArea="798, 112, 68, 17" CvTextArgument="ITA-F" CvType="Text" DesignTimeRectangle="795, 70, 80, 63" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='ToolStripContainer1' /&gt;&lt;wnd ctrlname='tbr_ToolBar' /&gt;&lt;ctrl name='ToolStrip1' role='tool bar' /&gt;&lt;ctrl name='エクスポート' role='push button' /&gt;" Guid="4b5b953c-fd3c-434d-adf5-d704980d81fd" InformativeScreenshot="a1d3aaaad2c47b04b964677590e9a752.png" Reference="aTUKfTl87kq-2WjXj9bMtA/-LJkTOr620-N4MxPo1sXjg" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUCSK00100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                                  </uix:NClick.Target>
+                                  <uix:NClick.VerifyOptions>
+                                    <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                      <uix:VerifyExecutionOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionOptions.Retry>
+                                      <uix:VerifyExecutionOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionOptions.Timeout>
+                                    </uix:VerifyExecutionOptions>
+                                  </uix:NClick.VerifyOptions>
+                                </uix:NClick>
+                                <Assign DisplayName="代入" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="Assign_6">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[str_発注データパス]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String" xml:space="preserve">["V:\DX化関係\プロジェクトファイル\2.購買処理自動化\発注書バックアップ\発注書一覧"&amp;
+datetime.now.ToString("yyyy.MM.dd.HH.mm.ss")&amp;".xlsx"]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 'ネットワーク'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,296" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="e5d4108c-67c6-422b-af34-a62e8a540aff" Text="[str_発注データパス]" Version="V4">
+                                  <uix:NTypeInto.Target>
+                                    <uix:TargetAnchorable CVScreenId="0770e0e8-d84d-49f9-8091-d59d74f408b6" ContentHash="FuMLHck1Tk-nVWesU6tW2g" CvElementArea="163, 405, 777, 30" CvType="InputBox" DesignTimeRectangle="170, 411, 749, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='ファイル名:' cls='ComboBox' /&gt;&lt;wnd ctrlid='1001' /&gt;" Guid="a5d7e9a5-a2a3-43e2-ab7e-70acc0129e34" InformativeScreenshot="1e907ef5450b07686c15cae0fd3057fe.png" Reference="aTUKfTl87kq-2WjXj9bMtA/lK8bsBiqHUS6akc27NFAhQ" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' cls='#32770' title='名前を付けて保存' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="0770e0e8-d84d-49f9-8091-d59d74f408b6" CvTextArea="75, 411, 85, 18" CvTextArgument="77416(N):" CvType="Text" DesignTimeRectangle="76, 386, 70, 40" FuzzySelectorArgument="&lt;wnd aaname='コントロール ホスト' cls='NamespaceTreeControl' title='Namespace Tree Control' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;wnd ctrlid='100' title='ナビゲーション ウィンドウ' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='ネットワーク' role='outline item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='ネットワーク' /&gt;" Guid="27f5fa5b-144d-4944-9c12-e1e162d72ee6" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                    </uix:TargetAnchorable>
+                                  </uix:NTypeInto.Target>
+                                  <uix:NTypeInto.VerifyOptions>
+                                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                    </uix:VerifyExecutionTypeIntoOptions>
+                                  </uix:NTypeInto.VerifyOptions>
+                                </uix:NTypeInto>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック '保存(&amp;S)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,233" sap2010:WorkflowViewState.IdRef="NClick_14" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e5d4108c-67c6-422b-af34-a62e8a540aff" Version="V4">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable CVScreenId="0069651d-9d20-4f25-8af6-78b7ddf5c1ba" ContentHash="ajAsBrKFMU6PUo-KeiksuQ" CvElementArea="692, 534, 111, 33" CvTextArea="722, 541, 48, 18" CvTextArgument="RB(S)" CvType="Button" DesignTimeRectangle="694, 536, 110, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='保存(&amp;amp;S)' /&gt;" Guid="8a6e0998-ad14-4735-b7d0-cf29f3bff438" InformativeScreenshot="1bf94365e3a56e0f970ed17faf08fb1f.png" Reference="aTUKfTl87kq-2WjXj9bMtA/DuA3pqy2REeXVp1CpfzB5A" ScopeSelectorArgument="&lt;wnd app='technoa.euc_menu.exe' cls='#32770' title='名前を付けて保存' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None" />
+                                  </uix:NClick.Target>
+                                  <uix:NClick.VerifyOptions>
+                                    <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                      <uix:VerifyExecutionOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionOptions.Retry>
+                                      <uix:VerifyExecutionOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionOptions.Timeout>
+                                    </uix:VerifyExecutionOptions>
+                                  </uix:NClick.VerifyOptions>
+                                </uix:NClick>
+                                <Delay DisplayName="保存が終わるまで10s待機" Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,120" sap2010:WorkflowViewState.IdRef="Delay_4" />
+                              </Sequence>
+                              <ui:CommentOut DisplayName="コメント アウト" sap:VirtualizedContainerService.HintSize="486,198" sap2010:WorkflowViewState.IdRef="CommentOut_4">
+                                <ui:CommentOut.Body>
+                                  <Sequence DisplayName="無視されるアクティビティ" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </Sequence>
+                                </ui:CommentOut.Body>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:CommentOut>
+                            </Sequence>
+                          </ActivityAction>
+                        </uix:NApplicationCard.Body>
+                        <uix:NApplicationCard.OCREngine>
+                          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                            <ActivityFunc.Argument>
+                              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                            </ActivityFunc.Argument>
+                          </ActivityFunc>
+                        </uix:NApplicationCard.OCREngine>
+                        <uix:NApplicationCard.TargetApp>
+                          <uix:TargetApp Area="1912, -489, 1296, 992" ContentHash="w_2fOoMgrUeg4IARjByjNQ" FilePath="C:\Program Files (x86)\Technoa\EUCTOOL\technoa.euc_menu.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAH3SURBVDhPtVNLS1tBFJ5fIAgiiqGClC4LXbrrQhddWEEQaaybJmRh3BQFlWy6sUQFRWkrQU2hYimxIIibNBAfC400SQlJtCWMuhB8ECfJNUweej3yTY30phQL4geHO3fmfN95zBnG7gtxqdvCms4ZY57ys1sRl7orrOm0kTonfBljDeU+f2G9cFnpz160Y/3o1UefP1nk/mSRYGFNF4wx22ZG59dro2Bc6r641Gk3R4jqfND1ybPI03z5sECLB3llyAb/EPy6fdxvEJj5vgdl5QSDk/eoQO+4pIFAiqyrp9SzlaG3P3P02P6F6jqmmgwCFc1vQOIgg/h5T9JQJKNIIL9YS5E1qFHvttpHY1FC5Z8aznrzB+FPFgXIfRtCEZUFNbL8yJI9JpWAY0fScEJCxGYQGf22E/QeFYQzlqWBiEbdoTOyBNKKbAmkxbO5X8IekwICKGVwZR8ivwXQRKR/XTOHE6IhKgQanVtUa/bQ08kABETH+zVe3TKC672J7huPnPCXs5tBU6ebzPNRURKAdYfOxPPZqMvU6eY4r2mbABkl3MCFRla1jiEtOJJ99YD37ubIkcgjZdEyHcJE9te0TWAO1LyUA5ulprQ/eb0gHIm8sHqiHFfX0OUu1Wzo/j9R1Tpmezi4hDtHuoj+f8QyYGBufwd3wRVK0nfXrx8ZMgAAAABJRU5ErkJggg==" InformativeScreenshot="d9960248da24199dac6810a5bf2a3994.png" Reference="aTUKfTl87kq-2WjXj9bMtA/nbMAd-KdbEioz1x_cJAU4A" Selector="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUCSK00100' /&gt;" Version="V2" />
+                        </uix:NApplicationCard.TargetApp>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </uix:NApplicationCard>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.OCREngine>
+                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                    <ActivityFunc.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                    </ActivityFunc.Argument>
+                  </ActivityFunc>
+                </uix:NApplicationCard.OCREngine>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="1912, -489, 1296, 992" ContentHash="eOQ-SzLAPU2SJey2Xo498A" FilePath="C:\Program Files (x86)\Technoa\EUCTOOL\technoa.euc_menu.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAH3SURBVDhPtVNLS1tBFJ5fIAgiiqGClC4LXbrrQhddWEEQaaybJmRh3BQFlWy6sUQFRWkrQU2hYimxIIibNBAfC400SQlJtCWMuhB8ECfJNUweej3yTY30phQL4geHO3fmfN95zBnG7gtxqdvCms4ZY57ys1sRl7orrOm0kTonfBljDeU+f2G9cFnpz160Y/3o1UefP1nk/mSRYGFNF4wx22ZG59dro2Bc6r641Gk3R4jqfND1ybPI03z5sECLB3llyAb/EPy6fdxvEJj5vgdl5QSDk/eoQO+4pIFAiqyrp9SzlaG3P3P02P6F6jqmmgwCFc1vQOIgg/h5T9JQJKNIIL9YS5E1qFHvttpHY1FC5Z8aznrzB+FPFgXIfRtCEZUFNbL8yJI9JpWAY0fScEJCxGYQGf22E/QeFYQzlqWBiEbdoTOyBNKKbAmkxbO5X8IekwICKGVwZR8ivwXQRKR/XTOHE6IhKgQanVtUa/bQ08kABETH+zVe3TKC672J7huPnPCXs5tBU6ebzPNRURKAdYfOxPPZqMvU6eY4r2mbABkl3MCFRla1jiEtOJJ99YD37ubIkcgjZdEyHcJE9te0TWAO1LyUA5ulprQ/eb0gHIm8sHqiHFfX0OUu1Wzo/j9R1Tpmezi4hDtHuoj+f8QyYGBufwd3wRVK0nfXrx8ZMgAAAABJRU5ErkJggg==" InformativeScreenshot="ed4a800422403d036d8618419b84d031.png" Reference="aTUKfTl87kq-2WjXj9bMtA/vxgymMqn2U6Vlg_lPrlwBw" Selector="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUC_Menu' /&gt;" Version="V2" />
+                </uix:NApplicationCard.TargetApp>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NApplicationCard>
+            </Sequence>
+            <FlowStep.Next>
+              <FlowStep x:Name="__ReferenceID1" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">245,275</av:Point>
+                    <av:Size x:Key="ShapeSize">110,70</av:Size>
+                    <av:PointCollection x:Key="ConnectorLocation">355,310 405,310</av:PointCollection>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="発注データ加工" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uga:ReadRangeConnections x:TypeArguments="sd2:DataTable1" ConnectionAccountName="{x:Null}" ContinueOnError="{x:Null}" ManualEntrySpreadsheetId="{x:Null}" RangeInformation="{x:Null}" Spreadsheet="{x:Null}" TemplateBrowserItemFriendlyName="{x:Null}" TemplateBrowserItemId="{x:Null}" AuthScopesInvalid="False" BrowserItemFriendlyName="注文一覧" BrowserItemId="https://docs.google.com/spreadsheets/d/1jOhSCQAc4xgLg14K6f1vyU9U9mGi6nWFiccS-yxAcD8/edit?usp=drivesdk" ConnectionId="278ba2d2-d90c-4b01-b0ab-cea324632383" DisplayName="範囲を読み込み" HasHeaders="True" sap:VirtualizedContainerService.HintSize="648,296" sap2010:WorkflowViewState.IdRef="ReadRangeConnections`1_1" ItemSelectionMode="Browse" Range="明細一覧" ReadAs="Values" Result="[dt_アプリデータ]" UseConnectionService="True" WorkingWithTemplateSpreadsheet="False">
+                    <uga:ReadRangeConnections.ColumnNames>
+                      <x:Array Type="x:String">
+                        <x:String>注文書明細ID</x:String>
+                        <x:String>注文書ID</x:String>
+                        <x:String>日付</x:String>
+                        <x:String>取引先社名</x:String>
+                        <x:String>商品名</x:String>
+                        <x:String>注文番号</x:String>
+                        <x:String>今回請求額</x:String>
+                        <x:String>照合日</x:String>
+                      </x:Array>
+                    </uga:ReadRangeConnections.ColumnNames>
+                    <uga:ReadRangeConnections.FileIdBackup>
+                      <usau:BackupSlot x:TypeArguments="ugade:EDriveItemMode" x:Name="__ReferenceID0" StoredValue="Browse">
+                        <usau:BackupSlot.BackupValues>
+                          <scg:Dictionary x:TypeArguments="ugade:EDriveItemMode, scg:List(x:Object)" />
+                        </usau:BackupSlot.BackupValues>
+                      </usau:BackupSlot>
+                    </uga:ReadRangeConnections.FileIdBackup>
+                    <uga:ReadRangeConnections.Item>
+                      <ugam:DriveItemArgument Backup="{x:Reference __ReferenceID0}" ConnectionDescriptor="{x:Null}" Existing="{x:Null}" FullPath="{x:Null}" IdOrUrl="{x:Null}" ParentId="{x:Null}" ParentIdFriendlyName="{x:Null}" RelativePath="{x:Null}" BrowserId="https://docs.google.com/spreadsheets/d/1jOhSCQAc4xgLg14K6f1vyU9U9mGi6nWFiccS-yxAcD8/edit?usp=drivesdk" ConnectionKey="3c9253a2-e1a1-4419-aa4d-d4fb7fd8ca64" FriendlyName="注文一覧" FullPathHint="My Drive/appsheet/data/請求書一括登録-282956037/注文一覧" InputMode="Browse">
+                        <ugam:DriveItemArgument.ParentIdFullPathHint>
+                          <InArgument x:TypeArguments="x:String">
+                            <Literal x:TypeArguments="x:String" Value="" />
+                          </InArgument>
+                        </ugam:DriveItemArgument.ParentIdFullPathHint>
+                      </ugam:DriveItemArgument>
+                    </uga:ReadRangeConnections.Item>
+                    <uga:ReadRangeConnections.RangeMetadata>
+                      <ugsm:RangeMetadataSlim ColumnStart="1" RangeType="Range" />
+                    </uga:ReadRangeConnections.RangeMetadata>
+                  </uga:ReadRangeConnections>
+                  <ui:AppendWriteCsvFile FilePath="{x:Null}" AddHeaders="True" CsvAction="Write" DataTable="[dt_アプリデータ]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="CSV に書き込み" Encoding="Shift-jis" sap:VirtualizedContainerService.HintSize="648,273" sap2010:WorkflowViewState.IdRef="AppendWriteCsvFile_1" PathResource="[LocalResource.FromPath(str_請求書データパス)]" ShouldQuote="True" />
+                  <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel プロセス スコープ" sap:VirtualizedContainerService.HintSize="648,4637" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+                    <ueab:ExcelProcessScopeX.Body>
+                      <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                        </ActivityAction.Argument>
+                        <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Excel ファイルを使用" sap:VirtualizedContainerService.HintSize="614,4527" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" KeepExcelFileOpen="True" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[str_照合excelパス]">
+                          <ueab:ExcelApplicationCard.Body>
+                            <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel_照合" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="580,4254" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Sequence DisplayName="前のデータをクリア" sap:VirtualizedContainerService.HintSize="546,61" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ueab:ClearRangeX DisplayName="シート/範囲/テーブルをクリア" HasHeaders="False" sap:VirtualizedContainerService.HintSize="433.6,148" sap2010:WorkflowViewState.IdRef="ClearRangeX_1" TargetRange="[Excel_照合.Sheet(&quot;請求書データ&quot;).Range(&quot;A2:C500&quot;)]" />
+                                  <ueab:ClearRangeX DisplayName="シート/範囲/テーブルをクリア" HasHeaders="False" sap:VirtualizedContainerService.HintSize="433.6,148" sap2010:WorkflowViewState.IdRef="ClearRangeX_2" TargetRange="[Excel_照合.Sheet(&quot;発注データ&quot;).Range(&quot;A2:H2000&quot;)]" />
+                                  <ueab:ClearRangeX DisplayName="シート/範囲/テーブルをクリア" HasHeaders="False" sap:VirtualizedContainerService.HintSize="433.6,148" sap2010:WorkflowViewState.IdRef="ClearRangeX_3" TargetRange="[Excel_照合.Sheet(&quot;データ照合&quot;).Range(&quot;A2:B500&quot;)]" />
+                                  <ueab:ClearRangeX DisplayName="シート/範囲/テーブルをクリア" HasHeaders="False" sap:VirtualizedContainerService.HintSize="433.6,139.2" sap2010:WorkflowViewState.IdRef="ClearRangeX_4" TargetRange="[Excel_照合.Sheet(&quot;データ照合&quot;).Range(&quot;G2:N500&quot;)]" />
+                                </Sequence>
+                                <Sequence DisplayName="請求書データ" sap:VirtualizedContainerService.HintSize="546,1174" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ui:ReadCsvFile FilePath="{x:Null}" DataTable="[dt_請求書データ]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="CSV を読み込み" Encoding="Shift-jis" sap:VirtualizedContainerService.HintSize="434,174" sap2010:WorkflowViewState.IdRef="ReadCsvFile_1" PathResource="[LocalResource.FromPath(str_請求書データパス)]" />
+                                  <ui:FilterDataTable DataTable="[dt_請求書データ]" DisplayName="データ テーブルをフィルター" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="434,199" sap2010:WorkflowViewState.IdRef="FilterDataTable_2" OutputDataTable="[dt_請求書データ]" SelectColumnsMode="Keep">
+                                    <ui:FilterDataTable.Filters>
+                                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                                        <ui:FilterOperationArgument Column="{x:Null}" Operand="{x:Null}" BooleanOperator="And" Operator="LT" />
+                                      </scg:List>
+                                    </ui:FilterDataTable.Filters>
+                                    <ui:FilterDataTable.SelectColumns>
+                                      <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                        <InArgument x:TypeArguments="x:String">["取引先社名"]</InArgument>
+                                        <InArgument x:TypeArguments="x:String">["商品名"]</InArgument>
+                                        <InArgument x:TypeArguments="x:String">["注文番号"]</InArgument>
+                                        <InArgument x:TypeArguments="x:String">["今回請求額"]</InArgument>
+                                      </scg:List>
+                                    </ui:FilterDataTable.SelectColumns>
+                                  </ui:FilterDataTable>
+                                  <ui:FilterDataTable DataTable="[dt_請求書データ]" DisplayName="データ テーブルをフィルター" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="434,199" sap2010:WorkflowViewState.IdRef="FilterDataTable_5" OutputDataTable="[dt_請求書データ計算用]" SelectColumnsMode="Keep">
+                                    <ui:FilterDataTable.Filters>
+                                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                                        <ui:FilterOperationArgument Column="{x:Null}" Operand="{x:Null}" BooleanOperator="And" Operator="LT" />
+                                      </scg:List>
+                                    </ui:FilterDataTable.Filters>
+                                    <ui:FilterDataTable.SelectColumns>
+                                      <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                        <InArgument x:TypeArguments="x:String">["注文番号"]</InArgument>
+                                      </scg:List>
+                                    </ui:FilterDataTable.SelectColumns>
+                                  </ui:FilterDataTable>
+                                  <ui:RemoveDuplicateRows DataTable="[dt_請求書データ計算用]" DisplayName="重複行を削除" sap:VirtualizedContainerService.HintSize="434,117" sap2010:WorkflowViewState.IdRef="RemoveDuplicateRows_2" OutputDataTable="[dt_請求書データ計算用]" />
+                                  <ueab:WriteRangeX Destination="[Excel_照合.Sheet(&quot;請求書データ&quot;).Range(&quot;F1&quot;)]" DisplayName="データ テーブルを Excel に書き込み" sap:VirtualizedContainerService.HintSize="434,197" sap2010:WorkflowViewState.IdRef="WriteRangeX_6" IgnoreEmptySource="False" Source="[dt_請求書データ計算用]" />
+                                  <ueab:WriteRangeX Destination="[Excel_照合.Sheet(&quot;請求書データ&quot;).Range(&quot;A1&quot;)]" DisplayName="データ テーブルを Excel に書き込み" sap:VirtualizedContainerService.HintSize="434,188" sap2010:WorkflowViewState.IdRef="WriteRangeX_2" IgnoreEmptySource="False" Source="[dt_請求書データ]" />
+                                </Sequence>
+                                <Sequence DisplayName="発注データ" sap:VirtualizedContainerService.HintSize="546,1403" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Excel ファイルを使用" sap:VirtualizedContainerService.HintSize="512,1115" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[str_発注データパス]">
+                                    <ueab:ExcelApplicationCard.Body>
+                                      <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                                        <ActivityAction.Argument>
+                                          <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel_発注" />
+                                        </ActivityAction.Argument>
+                                        <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="478,806" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ueab:ReadRangeX DisplayName="範囲を読み込み" sap:VirtualizedContainerService.HintSize="444,207" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[Excel_発注.Sheet(&quot;Sheet1&quot;).Range(&quot;&quot;)]" SaveTo="[dt_発注データ]">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ueab:ReadRangeX>
+                                          <ueab:WriteRangeX Destination="[Excel_照合.Sheet(&quot;発注データ&quot;).Range(&quot;A1&quot;)]" DisplayName="データ テーブルを Excel に書き込み" sap:VirtualizedContainerService.HintSize="444,197" sap2010:WorkflowViewState.IdRef="WriteRangeX_5" IgnoreEmptySource="False" Source="[dt_発注データ]" />
+                                          <ui:FilterDataTable sap2010:Annotation.AnnotationText="※後ほど企業名追加したい" DataTable="[dt_発注データ]" DisplayName="データ テーブルをフィルター" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="444,230" sap2010:WorkflowViewState.IdRef="FilterDataTable_1" OutputDataTable="[dt_発注データ]" SelectColumnsMode="Keep">
+                                            <ui:FilterDataTable.Filters>
+                                              <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                                                <ui:FilterOperationArgument Column="{x:Null}" Operand="{x:Null}" BooleanOperator="And" Operator="LT" />
+                                              </scg:List>
+                                            </ui:FilterDataTable.Filters>
+                                            <ui:FilterDataTable.SelectColumns>
+                                              <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                                <InArgument x:TypeArguments="x:String">["発注伝票No"]</InArgument>
+                                                <InArgument x:TypeArguments="x:String">["税抜き金額"]</InArgument>
+                                              </scg:List>
+                                            </ui:FilterDataTable.SelectColumns>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:FilterDataTable>
+                                          <ui:RemoveDuplicateRows DataTable="[dt_発注データ]" DisplayName="重複行を削除" sap:VirtualizedContainerService.HintSize="444,108" sap2010:WorkflowViewState.IdRef="RemoveDuplicateRows_1" OutputDataTable="[dt_発注データ]" />
+                                        </Sequence>
+                                      </ActivityAction>
+                                    </ueab:ExcelApplicationCard.Body>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </ueab:ExcelApplicationCard>
+                                  <ueab:WriteRangeX Destination="[Excel_照合.Sheet(&quot;データ照合&quot;).Range(&quot;A1&quot;)]" DisplayName="データ テーブルを Excel に書き込み" sap:VirtualizedContainerService.HintSize="512,188" sap2010:WorkflowViewState.IdRef="WriteRangeX_1" IgnoreEmptySource="False" Source="[dt_発注データ]" />
+                                </Sequence>
+                                <Sequence DisplayName="データ照合" sap:VirtualizedContainerService.HintSize="546,1552" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ueab:ReadRangeX DisplayName="範囲を読み込み" sap:VirtualizedContainerService.HintSize="470,207" sap2010:WorkflowViewState.IdRef="ReadRangeX_2" Range="[Excel_照合.Sheet(&quot;データ照合&quot;).Range(&quot;A:D&quot;)]" SaveTo="[dt_データ照合]" />
+                                  <ui:FilterDataTable DataTable="[dt_データ照合]" DisplayName="データ テーブルをフィルター" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="470,199" sap2010:WorkflowViewState.IdRef="FilterDataTable_3" OutputDataTable="[dt_データ照合_要確認]" SelectColumnsMode="Remove">
+                                    <ui:FilterDataTable.Filters>
+                                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                                        <ui:FilterOperationArgument BooleanOperator="And" Operator="EQ">
+                                          <ui:FilterOperationArgument.Column>
+                                            <InArgument x:TypeArguments="x:String">["金額チェック"]</InArgument>
+                                          </ui:FilterOperationArgument.Column>
+                                          <ui:FilterOperationArgument.Operand>
+                                            <InArgument x:TypeArguments="x:String">["✕"]</InArgument>
+                                          </ui:FilterOperationArgument.Operand>
+                                        </ui:FilterOperationArgument>
+                                      </scg:List>
+                                    </ui:FilterDataTable.Filters>
+                                    <ui:FilterDataTable.SelectColumns>
+                                      <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                        <InArgument x:TypeArguments="x:String">["金額チェック"]</InArgument>
+                                      </scg:List>
+                                    </ui:FilterDataTable.SelectColumns>
+                                  </ui:FilterDataTable>
+                                  <ui:FilterDataTable DataTable="[dt_データ照合]" DisplayName="データ テーブルをフィルター" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="470,199" sap2010:WorkflowViewState.IdRef="FilterDataTable_4" OutputDataTable="[dt_データ照合_問題無し]" SelectColumnsMode="Remove">
+                                    <ui:FilterDataTable.Filters>
+                                      <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                                        <ui:FilterOperationArgument BooleanOperator="And" Operator="EQ">
+                                          <ui:FilterOperationArgument.Column>
+                                            <InArgument x:TypeArguments="x:String">["金額チェック"]</InArgument>
+                                          </ui:FilterOperationArgument.Column>
+                                          <ui:FilterOperationArgument.Operand>
+                                            <InArgument x:TypeArguments="x:String">["◯"]</InArgument>
+                                          </ui:FilterOperationArgument.Operand>
+                                        </ui:FilterOperationArgument>
+                                      </scg:List>
+                                    </ui:FilterDataTable.Filters>
+                                    <ui:FilterDataTable.SelectColumns>
+                                      <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                        <InArgument x:TypeArguments="x:String">["金額チェック"]</InArgument>
+                                      </scg:List>
+                                    </ui:FilterDataTable.SelectColumns>
+                                  </ui:FilterDataTable>
+                                  <ueab:WriteRangeX Destination="[Excel_照合.Sheet(&quot;データ照合&quot;).Range(&quot;G2&quot;)]" DisplayName="データ テーブルを Excel に書き込み" ExcludeHeaders="True" sap:VirtualizedContainerService.HintSize="470,197" sap2010:WorkflowViewState.IdRef="WriteRangeX_3" IgnoreEmptySource="False" Source="[dt_データ照合_要確認]">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </ueab:WriteRangeX>
+                                  <Assign DisplayName="代入" sap:VirtualizedContainerService.HintSize="470,179" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                    <Assign.To>
+                                      <OutArgument x:TypeArguments="x:Int32">[int_データ数]</OutArgument>
+                                    </Assign.To>
+                                    <Assign.Value>
+                                      <InArgument x:TypeArguments="x:Int32">[dt_データ照合_問題無し.RowCount]</InArgument>
+                                    </Assign.Value>
+                                  </Assign>
+                                  <If Condition="[int_データ数 &lt;&gt; 0]" DisplayName="条件分岐 (if)" sap:VirtualizedContainerService.HintSize="470,480" sap2010:WorkflowViewState.IdRef="If_1">
+                                    <If.Then>
+                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,252" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ueab:WriteRangeX Destination="[Excel_照合.Sheet(&quot;データ照合&quot;).Range(&quot;L2&quot;)]" DisplayName="データ テーブルを Excel に書き込み" ExcludeHeaders="True" sap:VirtualizedContainerService.HintSize="434,188" sap2010:WorkflowViewState.IdRef="WriteRangeX_4" IgnoreEmptySource="False" Source="[dt_データ照合_問題無し]">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ueab:WriteRangeX>
+                                      </Sequence>
+                                    </If.Then>
+                                    <If.Else>
+                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,94" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </Sequence>
+                                    </If.Else>
+                                  </If>
+                                </Sequence>
+                              </Sequence>
+                            </ActivityAction>
+                          </ueab:ExcelApplicationCard.Body>
+                        </ueab:ExcelApplicationCard>
+                      </ActivityAction>
+                    </ueab:ExcelProcessScopeX.Body>
+                  </ueab:ExcelProcessScopeX>
+                </Sequence>
+                <FlowStep.Next>
+                  <FlowStep x:Name="__ReferenceID3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <av:Point x:Key="ShapeLocation">405,275</av:Point>
+                        <av:Size x:Key="ShapeSize">110,70</av:Size>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Sequence DisplayName="検収入力" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel プロセス スコープ" sap:VirtualizedContainerService.HintSize="610,654" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_2">
+                        <ueab:ExcelProcessScopeX.Body>
+                          <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                            </ActivityAction.Argument>
+                            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Excel ファイルを使用" sap:VirtualizedContainerService.HintSize="512,535" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_3" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[str_照合excelパス]">
+                              <ueab:ExcelApplicationCard.Body>
+                                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="478,262" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ueab:ReadRangeX DisplayName="範囲を読み込み" sap:VirtualizedContainerService.HintSize="444,198" sap2010:WorkflowViewState.IdRef="ReadRangeX_3" Range="[Excel.Sheet(&quot;データ照合&quot;).Range(&quot;L1&quot;)]" SaveTo="[dt_検収入力]" />
+                                  </Sequence>
+                                </ActivityAction>
+                              </ueab:ExcelApplicationCard.Body>
+                            </ueab:ExcelApplicationCard>
+                          </ActivityAction>
+                        </ueab:ExcelProcessScopeX.Body>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </ueab:ExcelProcessScopeX>
+                      <uix:NApplicationCard CloseMode="Never" DisplayName="アプリケーションブラウザーを使用(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="610,5212" sap2010:WorkflowViewState.IdRef="NApplicationCard_6" ScopeGuid="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e">
+                        <uix:NApplicationCard.Body>
+                          <ActivityAction x:TypeArguments="x:Object">
+                            <ActivityAction.Argument>
+                              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                            </ActivityAction.Argument>
+                            <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="576,4916" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                              <Sequence.Variables>
+                                <Variable x:TypeArguments="x:String" Name="str_前月末日" />
+                              </Sequence.Variables>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 ''担当者コード''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,296" sap2010:WorkflowViewState.IdRef="NTypeInto_8" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Text="0169" Version="V5">
+                                <uix:NTypeInto.Target>
+                                  <uix:TargetAnchorable CVScreenId="1cb14dee-8fa9-4f87-aea4-0b47759d35ba" CvElementArea="234, 209, 122, 21" CvType="InputBox" DesignTimeRectangle="235, 210, 120, 20" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='txtPersonCd' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='txtPersonCd' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="5c658d6e-81e2-4e8a-8c80-b72f349b20fa" InformativeScreenshot="d3b6018ba73f665a5cb0909abb2aeede.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmLogin' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target CVScreenId="1cb14dee-8fa9-4f87-aea4-0b47759d35ba" CvElementArea="138, 209, 94, 21" CvType="InputBox" DesignTimeRectangle="140, 211, 92, 18" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='lblPersonCd' /&gt;&lt;ctrl name='担当者コード' role='text' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='lblPersonCd' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;ctrl name='担当者コード' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='担当者コード' /&gt;" Guid="c8b060ea-b080-4f32-8262-69b6ec88a76c" SearchSteps="FuzzySelector, CV" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                    <uix:TargetAnchorable.PointOffset>
+                                      <uix:PointOffset />
+                                    </uix:TargetAnchorable.PointOffset>
+                                  </uix:TargetAnchorable>
+                                </uix:NTypeInto.Target>
+                                <uix:NTypeInto.VerifyOptions>
+                                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                      <InArgument x:TypeArguments="x:Boolean" />
+                                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                  </uix:VerifyExecutionTypeIntoOptions>
+                                </uix:NTypeInto.VerifyOptions>
+                              </uix:NTypeInto>
+                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 ''パスワード''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,259" sap2010:WorkflowViewState.IdRef="NTypeInto_9" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Text="169x530" Version="V5">
+                                <uix:NTypeInto.Target>
+                                  <uix:TargetAnchorable CVScreenId="ba0c52c8-cf5c-4306-ad2c-f91a78f5825a" CvElementArea="234, 232, 122, 23" CvType="InputBox" DesignTimeRectangle="235, 234, 120, 20" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='txtPassword' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='txtPassword' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="5cc37e3d-24b5-4a27-9455-d8b822d97f0a" InformativeScreenshot="1896b79093b23f67deec742ddd013989.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmLogin' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                                    <uix:TargetAnchorable.Anchors>
+                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                        <uix:Target CVScreenId="ba0c52c8-cf5c-4306-ad2c-f91a78f5825a" CvElementArea="139, 233, 94, 21" CvType="InputBox" DesignTimeRectangle="140, 235, 92, 18" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='lblPassword' /&gt;&lt;ctrl name='パスワード' role='text' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='lblPassword' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;ctrl name='パスワード' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='パスワード' /&gt;" Guid="39238cfc-4bdf-4eba-a5c7-0f95245401fb" SearchSteps="FuzzySelector, CV" />
+                                      </scg:List>
+                                    </uix:TargetAnchorable.Anchors>
+                                    <uix:TargetAnchorable.PointOffset>
+                                      <uix:PointOffset />
+                                    </uix:TargetAnchorable.PointOffset>
+                                  </uix:TargetAnchorable>
+                                </uix:NTypeInto.Target>
+                              </uix:NTypeInto>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''OK(O)''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,233" sap2010:WorkflowViewState.IdRef="NClick_15" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Version="V5">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable DesignTimeRectangle="171, 266, 88, 24" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='btnOK' /&gt;&lt;ctrl name='OK(O)' role='push button' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='btnOK' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;ctrl name='OK(O)' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='OK(O)' /&gt;" Guid="a586473a-a5ed-455d-b9c6-c5c3ddc05783" InformativeScreenshot="cd7ed9e7a129128cb1755a8da68d7ec3.png" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmLogin' /&gt;" SearchSteps="Selector" Version="V6">
+                                    <uix:TargetAnchorable.PointOffset>
+                                      <uix:PointOffset />
+                                    </uix:TargetAnchorable.PointOffset>
+                                  </uix:TargetAnchorable>
+                                </uix:NClick.Target>
+                                <uix:NClick.VerifyOptions>
+                                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                    <uix:VerifyExecutionOptions.Retry>
+                                      <InArgument x:TypeArguments="x:Boolean" />
+                                    </uix:VerifyExecutionOptions.Retry>
+                                    <uix:VerifyExecutionOptions.Timeout>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:VerifyExecutionOptions.Timeout>
+                                  </uix:VerifyExecutionOptions>
+                                </uix:NClick.VerifyOptions>
+                              </uix:NClick>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''請求書受取後の処理''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,233" sap2010:WorkflowViewState.IdRef="NClick_16" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Version="V5">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable CVScreenId="80b3f476-62c9-4359-9cd7-48eb3e8b82b9" CvElementArea="12, 460, 226, 29" CvType="Button" DesignTimeRectangle="13, 462, 223, 26" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='WindowDockingArea1' /&gt;&lt;wnd ctrlname='DockableWindow1' /&gt;&lt;wnd ctrlname='lpcMyMenu' /&gt;&lt;wnd ctrlname='exbList' /&gt;&lt;ctrl name='MyMenu' role='outline' /&gt;&lt;ctrl name='請求書受取後の処理' role='outline button' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='WindowDockingArea1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='DockableWindow1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='lpcMyMenu' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='exbList' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;ctrl name='MyMenu' role='outline' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='請求書受取後の処理' role='outline button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='請求書受取後の処理' /&gt;" Guid="4903bb4c-b583-4ced-a108-daf058037f9a" InformativeScreenshot="128321777e5a5442388a6e949d69f4fc.png" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                    <uix:TargetAnchorable.PointOffset>
+                                      <uix:PointOffset />
+                                    </uix:TargetAnchorable.PointOffset>
+                                  </uix:TargetAnchorable>
+                                </uix:NClick.Target>
+                                <uix:NClick.VerifyOptions>
+                                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                    <uix:VerifyExecutionOptions.Retry>
+                                      <InArgument x:TypeArguments="x:Boolean" />
+                                    </uix:VerifyExecutionOptions.Retry>
+                                    <uix:VerifyExecutionOptions.Timeout>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:VerifyExecutionOptions.Timeout>
+                                  </uix:VerifyExecutionOptions>
+                                </uix:NClick.VerifyOptions>
+                              </uix:NClick>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''納入即検収入力''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,233" sap2010:WorkflowViewState.IdRef="NClick_17" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Version="V5">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable CVScreenId="19dc8a54-52e5-46fb-be76-1731809c1a71" CvTextArea="39, 515, 95, 17" CvTextArgument="ל##ARDPEHRAS" CvType="Text" DesignTimeRectangle="15, 514, 219, 22" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='WindowDockingArea1' /&gt;&lt;wnd ctrlname='DockableWindow1' /&gt;&lt;wnd ctrlname='lpcMyMenu' /&gt;&lt;wnd ctrlname='exbList' /&gt;&lt;ctrl name='MyMenu' role='outline' /&gt;&lt;ctrl name='納入即検収入力' role='push button' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='WindowDockingArea1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='DockableWindow1' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='lpcMyMenu' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='exbList' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;ctrl name='MyMenu' role='outline' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='納入即検収入力' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='納入即検収入力' /&gt;" Guid="f30157c9-a39c-4649-b368-b6a589583581" InformativeScreenshot="19bf48b3348be0a327fa065f218f49c7.png" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                    <uix:TargetAnchorable.PointOffset>
+                                      <uix:PointOffset />
+                                    </uix:TargetAnchorable.PointOffset>
+                                  </uix:TargetAnchorable>
+                                </uix:NClick.Target>
+                                <uix:NClick.VerifyOptions>
+                                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                    <uix:VerifyExecutionOptions.Retry>
+                                      <InArgument x:TypeArguments="x:Boolean" />
+                                    </uix:VerifyExecutionOptions.Retry>
+                                    <uix:VerifyExecutionOptions.Timeout>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:VerifyExecutionOptions.Timeout>
+                                  </uix:VerifyExecutionOptions>
+                                </uix:NClick.VerifyOptions>
+                              </uix:NClick>
+                              <Assign DisplayName="代入" sap:VirtualizedContainerService.HintSize="542,179" sap2010:WorkflowViewState.IdRef="Assign_7">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="s:DateTime">[datetime_今月1日]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="s:DateTime">[Cdate(Today.ToString("yyyy/MM/01"))]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="代入" sap:VirtualizedContainerService.HintSize="542,179" sap2010:WorkflowViewState.IdRef="Assign_8">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[str_前月末日]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">[datetime_今月1日.AddDays(-1).ToString("yyyyMMdd")]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <Assign DisplayName="代入" sap:VirtualizedContainerService.HintSize="542,179" sap2010:WorkflowViewState.IdRef="Assign_9">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:Int32">[int_データ行]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:Int32">[dt_検収入力.RowCount]</InArgument>
+                                </Assign.Value>
+                              </Assign>
+                              <If Condition="[int_データ行 = 0]" DisplayName="条件分岐 (if)" sap:VirtualizedContainerService.HintSize="542,3059" sap2010:WorkflowViewState.IdRef="If_3">
+                                <If.Then>
+                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="540,177" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="メッセージ ボックス" sap:VirtualizedContainerService.HintSize="506,113" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;処理データがありません&quot;]" />
+                                  </Sequence>
+                                </If.Then>
+                                <If.Else>
+                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="540,2746" sap2010:WorkflowViewState.IdRef="Sequence_50">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt_検収入力]" DisplayName="繰り返し (データ テーブルの各行)" sap:VirtualizedContainerService.HintSize="506,2682" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                                      <ui:ForEachRow.Body>
+                                        <ActivityAction x:TypeArguments="sd3:DataRow">
+                                          <ActivityAction.Argument>
+                                            <DelegateInArgument x:TypeArguments="sd3:DataRow" Name="CurrentRow" />
+                                          </ActivityAction.Argument>
+                                          <Sequence DisplayName="本文" sap:VirtualizedContainerService.HintSize="504,2505" sap2010:WorkflowViewState.IdRef="Sequence_49">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 'Sheet1'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="470,259" sap2010:WorkflowViewState.IdRef="NTypeInto_10" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Text="[str_前月末日]" Version="V5">
+                                              <uix:NTypeInto.Target>
+                                                <uix:TargetAnchorable CVScreenId="5ef678cb-5921-465b-aebb-48039098544c" ContentHash="OVaVe7uju0CCkRCAKuyNTw" CvElementArea="521, 125, 100, 22" CvType="InputBox" DesignTimeRectangle="522, 127, 99, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='txtDeliYmd' /&gt;&lt;wnd ctrlname='txtDeliYmd' /&gt;" Guid="fbfabe98-4602-4baa-870e-17f20a26469d" InformativeScreenshot="dfbb59886ae4020303403d0eb1b83496.png" Reference="fW6ShiAlQku33kVnKFGocA/bMWS5VuH00ucCs2vMRHDiw" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                  <uix:TargetAnchorable.PointOffset>
+                                                    <uix:PointOffset Position="TopLeft" />
+                                                  </uix:TargetAnchorable.PointOffset>
+                                                </uix:TargetAnchorable>
+                                              </uix:NTypeInto.Target>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </uix:NTypeInto>
+                                            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 ''Sheet1''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="470,259" sap2010:WorkflowViewState.IdRef="NTypeInto_11" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Text="[CurrentRow(&quot;発注伝票No&quot;).ToString]" Version="V5">
+                                              <uix:NTypeInto.Target>
+                                                <uix:TargetAnchorable DesignTimeRectangle="522, 151, 104, 20" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='txtSOrderSlipNo' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;&lt;wnd ctrlname='txtSOrderSlipNo' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='Sheet1' /&gt;" Guid="bdf239a2-0724-4a27-90fc-065cb218c50a" InformativeScreenshot="9cf559c0f2258bf9f16a83f88c750bed.png" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector" Version="V6">
+                                                  <uix:TargetAnchorable.PointOffset>
+                                                    <uix:PointOffset />
+                                                  </uix:TargetAnchorable.PointOffset>
+                                                </uix:TargetAnchorable>
+                                              </uix:NTypeInto.Target>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </uix:NTypeInto>
+                                            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="キーボード ショートカット 'Sheet1(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="470,279" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5">
+                                              <uix:NKeyboardShortcuts.Target>
+                                                <uix:TargetAnchorable CVScreenId="e2953e24-2c36-478d-8b97-6febe322b123" ContentHash="NPSt4WXh4kSMY_Kro6tamg" CvTextArea="523, 152, 71, 14" CvTextArgument="0000017594" CvType="Text" DesignTimeRectangle="522, 151, 104, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;" Guid="12e49a1d-2452-4aae-adc8-e71fcbac5298" InformativeScreenshot="94f521ecef93d034fe9eaa745c06fae1.png" Reference="fW6ShiAlQku33kVnKFGocA/C7l-wKjTY0ydWzvZHR8MSA" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                              </uix:NKeyboardShortcuts.Target>
+                                              <uix:NKeyboardShortcuts.VerifyOptions>
+                                                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                  <uix:VerifyExecutionOptions.Retry>
+                                                    <InArgument x:TypeArguments="x:Boolean" />
+                                                  </uix:VerifyExecutionOptions.Retry>
+                                                  <uix:VerifyExecutionOptions.Timeout>
+                                                    <InArgument x:TypeArguments="x:Double" />
+                                                  </uix:VerifyExecutionOptions.Timeout>
+                                                </uix:VerifyExecutionOptions>
+                                              </uix:NKeyboardShortcuts.VerifyOptions>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </uix:NKeyboardShortcuts>
+                                            <uix:NGetText ContinueOnError="True" DisplayName="テキストを取得 'ES99100011 ： すでに検収が完了して…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="470,194" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" TextString="[str_検収済み]" Timeout="3" Version="V5">
+                                              <uix:NGetText.Target>
+                                                <uix:TargetAnchorable CVScreenId="252c4863-a1d0-4bb9-bae2-3c9ce0e538aa" ContentHash="s6WGV1kwz06KAZOW81WsEA" CvType="AnyWordGroup" DesignTimeRectangle="65, 59, 207, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlid='65535' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="41ab0c7b-62db-4434-8158-3e046e364604" InformativeScreenshot="3abfb757198690bbac4000ce1e1430d2.png" Reference="fW6ShiAlQku33kVnKFGocA/josKnqTua02GdlHHEP9dXA" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' cls='#32770' title='納入即検収入力' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                              </uix:NGetText.Target>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </uix:NGetText>
+                                            <If Condition="[str_検収済み = &quot;&quot;]" DisplayName="条件分岐 (if)" sap:VirtualizedContainerService.HintSize="470,1450" sap2010:WorkflowViewState.IdRef="If_2">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <If.Then>
+                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,788" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="キーボード ショートカット 'Sheet1(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,267" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(enter)][u(hk)]" Version="V5">
+                                                    <uix:NKeyboardShortcuts.Target>
+                                                      <uix:TargetAnchorable CVScreenId="e2953e24-2c36-478d-8b97-6febe322b123" ContentHash="NPSt4WXh4kSMY_Kro6tamg" CvTextArea="523, 152, 71, 14" CvTextArgument="0000017594" CvType="Text" DesignTimeRectangle="522, 151, 104, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;" Guid="12e49a1d-2452-4aae-adc8-e71fcbac5298" InformativeScreenshot="94f521ecef93d034fe9eaa745c06fae1.png" Reference="fW6ShiAlQku33kVnKFGocA/C7l-wKjTY0ydWzvZHR8MSA" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                                    </uix:NKeyboardShortcuts.Target>
+                                                    <uix:NKeyboardShortcuts.VerifyOptions>
+                                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                        <uix:VerifyExecutionOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionOptions.Retry>
+                                                        <uix:VerifyExecutionOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionOptions.Timeout>
+                                                      </uix:VerifyExecutionOptions>
+                                                    </uix:NKeyboardShortcuts.VerifyOptions>
+                                                  </uix:NKeyboardShortcuts>
+                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''全件表示(&amp;W)''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,233" sap2010:WorkflowViewState.IdRef="NClick_18" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Version="V5">
+                                                    <uix:NClick.Target>
+                                                      <uix:TargetAnchorable CVScreenId="871620c4-3825-4bdd-8e3d-956be09385ed" CvElementArea="1754, 245, 115, 27" CvTextArea="1771, 249, 72, 16" CvTextArgument="£1$ZT(W" CvType="Button" DesignTimeRectangle="1756, 247, 112, 24" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='btnAllRecord' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='btnAllRecord' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='全件表示(&amp;amp;W)' /&gt;" Guid="17118647-0407-466e-981a-ff0bc5998b26" InformativeScreenshot="8d272f8344c649ab073f959d68397678.png" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                                        <uix:TargetAnchorable.PointOffset>
+                                                          <uix:PointOffset />
+                                                        </uix:TargetAnchorable.PointOffset>
+                                                      </uix:TargetAnchorable>
+                                                    </uix:NClick.Target>
+                                                    <uix:NClick.VerifyOptions>
+                                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                        <uix:VerifyExecutionOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionOptions.Retry>
+                                                        <uix:VerifyExecutionOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionOptions.Timeout>
+                                                      </uix:VerifyExecutionOptions>
+                                                    </uix:NClick.VerifyOptions>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </uix:NClick>
+                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック '登録(&amp;R)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,224" sap2010:WorkflowViewState.IdRef="NClick_19" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Version="V5">
+                                                    <uix:NClick.Target>
+                                                      <uix:TargetAnchorable CVScreenId="7334b6d1-0014-4538-9d1f-f4cab0f45616" ContentHash="9cnEKKzXVEeNObtFknfxHg" CvTextArea="519, 935, 51, 16" CvTextArgument="T£}(R)" CvType="Text" DesignTimeRectangle="490, 933, 112, 24" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='pnlFunction' /&gt;&lt;wnd ctrlname='btnRegist' /&gt;" Guid="cb1ce918-ed25-4141-a666-49612f1ddba5" InformativeScreenshot="57aeae04623d872248333dcd8dc6dadb.png" Reference="fW6ShiAlQku33kVnKFGocA/Y4YyX8D8vU2IP8Avx7efaQ" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                                    </uix:NClick.Target>
+                                                    <uix:NClick.VerifyOptions>
+                                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                        <uix:VerifyExecutionOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionOptions.Retry>
+                                                        <uix:VerifyExecutionOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionOptions.Timeout>
+                                                      </uix:VerifyExecutionOptions>
+                                                    </uix:NClick.VerifyOptions>
+                                                  </uix:NClick>
+                                                </Sequence>
+                                              </If.Then>
+                                              <If.Else>
+                                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,528" sap2010:WorkflowViewState.IdRef="Sequence_48">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック 'OK'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="434,233" sap2010:WorkflowViewState.IdRef="NClick_20" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b3cdec5f-a9dd-4ece-b2d2-dfce246a229e" Version="V5">
+                                                    <uix:NClick.Target>
+                                                      <uix:TargetAnchorable CVScreenId="252c4863-a1d0-4bb9-bae2-3c9ce0e538aa" ContentHash="Wf0fvUOsGEqksEWMY40jKA" CvElementArea="212, 115, 74, 22" CvTextArea="241, 120, 16, 11" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="212, 114, 75, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='2' title='OK' /&gt;" Guid="5c51a546-9ab1-402e-bc93-4e43c0ba21f4" InformativeScreenshot="de254e925072866293f8852d47e2b082.png" Reference="fW6ShiAlQku33kVnKFGocA/IJIwwaz2LUOjhNXHRzkHjw" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' cls='#32770' title='納入即検収入力' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                                    </uix:NClick.Target>
+                                                    <uix:NClick.VerifyOptions>
+                                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                        <uix:VerifyExecutionOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionOptions.Retry>
+                                                        <uix:VerifyExecutionOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionOptions.Timeout>
+                                                      </uix:VerifyExecutionOptions>
+                                                    </uix:NClick.VerifyOptions>
+                                                  </uix:NClick>
+                                                  <Assign DisplayName="代入" sap:VirtualizedContainerService.HintSize="434,179" sap2010:WorkflowViewState.IdRef="Assign_10">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[str_検収済み]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String">[""]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <ui:Continue DisplayName="現在の繰り返しをスキップ" sap:VirtualizedContainerService.HintSize="434,52" sap2010:WorkflowViewState.IdRef="Continue_1" />
+                                                </Sequence>
+                                              </If.Else>
+                                            </If>
+                                          </Sequence>
+                                        </ActivityAction>
+                                      </ui:ForEachRow.Body>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:ForEachRow>
+                                  </Sequence>
+                                </If.Else>
+                              </If>
+                            </Sequence>
+                          </ActivityAction>
+                        </uix:NApplicationCard.Body>
+                        <uix:NApplicationCard.OCREngine>
+                          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                            <ActivityFunc.Argument>
+                              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                            </ActivityFunc.Argument>
+                          </ActivityFunc>
+                        </uix:NApplicationCard.OCREngine>
+                        <uix:NApplicationCard.TargetApp>
+                          <uix:TargetApp Area="777, 366, 366, 299" ContentHash="UpB8LSZZPEG0BW0_sknxxA" FilePath="C:\Program Files (x86)\Technoa\TECHS6\Client\technoa.techs.menu.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAZ7SURBVFhH1ZZ5bFTXFYdPq3GKqqpQNYRmaYVCQI0aVYhKNGqqpFLV9p9WjVKpS2gkpKIERREQy9g1ZjMmNgQDXjCUEoxZGkKKGYdAABPv+zre/Tw23rdh8ILt8ZiZmq+6c9/YM+4kbqP2j17p09w3y/t959yjpxH5f1tWw7vWaniTrIa3y2p4sRpem9XwbrQa3mULv/tfW1bDu9JqeLeZYSqUK35avWTOk3W51btx4e+/0GLywTKmPBvv3vNUWVs94+caPJyr93A2gAw/dR7OBJBe5xlLr/NkpNs8P1l430UXo+6XGXVnMeYmkAmnG1vXDBm1D0itnCclgOSKeZJMjlU9GMyo81y62OR5dmHW3MLhWovDlYHDNcZdF5+L04Wjf5rrjW4SS2bYXxRMXOE8+wKILZghsWym77TtQfKmEu/jwQJ3xmbpGMXHHcWYptOkSzGu6Tbpue9jsH2C90qnic6ZIfJTzfbbftxEBLD1lps3P3Hzu8yxSRFRQ/sVLdA5Dq1OsA1B7RDUBKCuFbbheepM6h2aBk1NxShphS623HDzxjXN69fcbPrYzauZLu/zx4c8j+6wYwlvRkR+LSLf1gIjbnwMT0HbCJT2Q263JqcLchXmdZ5JvqIHCgIoVPTiKuzjZraTXVfGeOGkk8d2d2IJb8ES0YJlewuWyBYlcEZE1muBYRc41BlPg3Ma7rmhdwKqh+B6O1gNyDTgiom69tEGWSYfmVy1M3uunn8cKIW387BsN7BEGVj+bGCJNrDEGFh2GkogT0Re0gI9EzqwbxL6J2FgCoam8ImpwWtx6uo/aIb3m+BC47/w8Ewd3ndLIboAovIhIg+25BIWYydsl52w3XbC9tgJ22tnSax9gUD7GHSowRvHNw9d96FbDVmA2MAkdN6H4n6w2uFiM7PnG/CklOPdbYZuz4fwPHg7F7blwJYcHont4JF9HSyJ62Dp/nmCBZruQfM9aBmB1hEwRqFtFOxj+OT8YkqgwQkFfXCzCyLNUFVteK4O9rNNSyyL7+QbIQgWqHWAzQF1d6H+rg5pdBJSTH2uBG506ipVmKraR3A4W3P45oHukAQLlA1C+RBUDEHlMFQNQ7UDakKIKdnCft0BFaSCI1QX5tvftelDUv9wYvbHW7Nnlx/sIxTBAqoiddOifigegJIBKB0kpJjaq+/f6tIVqyOIUjNQYM5ALisSBxYlWCC7G273wKc9kNMLub2Q1wf5AWJFppgSzOvVAursVfCOQo3aR+Tx+OGhRQkWuNYJ1zvhk0640aXbe6ubkGK5ffo99bkawuhC2FWsUfvIfJ5IcixKsEBmO1xRD5wOyOqAjzrg6h34+A7zcgFi/ldVcUwR7C3RqH1UAU8lOxclWOBSG3xo8nc7XLZDpsIv1h5aTD10dhfDvlKN2kcX8J3UkUUJFrjQCn9rhfcVBlw04ANFG3NySmxOzhRT576nBN4p06j9jkJWpo0vSrBARjM+zjbDuRY4b/KZYoYW21mkK08o16j9ziKePjGxKMECpxrgvUbN6UZIb4IzJnNiAXIXWrSYavn+MjhUqYkv983CC3ENxGw6O1u/+eLsMyenCEWQgCe12sWJevhLPZxUNMBfG1hUbE+xDj1SBUnVcLhKdyKuVH+2q4g1p6ZDEiTQseeqlRQbpNrgmA3S6jTH65gT88kFiJ1qhNgSOFAByTWQpn5bC0er4WDFnMR3T8+EJEhARFa+uGpd/PkNcYPjCQUPSaqF5FpIUXyOmDpzFZZSA8dtGiWTWKmHMraEZ8945njmUDsrXj3iWbJy3ZCIpIvIOr/AEhFZLSKviMg7rz//Sm32G2lTHK6GIzWaozXMifnkbLpK1QFVtZL1hVfp99RsxJayOrGdb2046g+tFJHLKkNEfiUiy/0Can1JRL4mIk+LiPo/v/nJpcvT436xubMp4pKHQ1X4SFRnrcSqtUB8me7CuxX6Nb6csZhskn++xfuDFWuGF4RuEJEfmRlfF5EvBwoELouIPCoiz4nIL0Uk6mer19/MfO3g6Pje3IccqIQEHear1HwOZP0+YfY3a168LyINInJVRBL+k9DPWup4njT/QP5RRA5FvvRa8+0/HZtSD57Gty7Mhq//rXvV0ie6RSRfRE6o7pldXPVFQ0MtdZOl5qz8VETeMsOsInJWRKJF5GUR+b7ZPdXF/9kKE5HHROR7IvJDEVkrIk+JyFfNWfq31z8Bg7ZNAQDyHhYAAAAASUVORK5CYII=" InformativeScreenshot="5b5d02896425d12e7c86161e90009e9f.png" Reference="fW6ShiAlQku33kVnKFGocA/u-M8fearWUSwec_mtMK-dQ" Selector="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmLogin' /&gt;" Version="V2" />
+                        </uix:NApplicationCard.TargetApp>
+                      </uix:NApplicationCard>
+                    </Sequence>
+                  </FlowStep>
+                </FlowStep.Next>
+              </FlowStep>
+            </FlowStep.Next>
+          </FlowStep>
+        </FlowStep.Next>
+      </FlowStep>
+      <x:Reference>__ReferenceID1</x:Reference>
+      <x:Reference>__ReferenceID2</x:Reference>
+      <x:Reference>__ReferenceID3</x:Reference>
+      <FlowStep x:Name="__ReferenceID6">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">85,145</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+            <av:PointCollection x:Key="ConnectorLocation">140,215 140,265</av:PointCollection>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="シーケンス" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_51">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+        <FlowStep.Next>
+          <FlowStep x:Name="__ReferenceID4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:Point x:Key="ShapeLocation">85,265</av:Point>
+                <av:Size x:Key="ShapeSize">110,70</av:Size>
+                <av:PointCollection x:Key="ConnectorLocation">140,335 140,375</av:PointCollection>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="発注情報取得" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" Level="Info" LogEntry="WithArguments" LogExit="WithArguments" UnSafe="False" WorkflowFileName="発注書データ取得.xaml">
+              <ui:InvokeWorkflowFile.Arguments>
+                <OutArgument x:TypeArguments="sd3:DataTable" x:Key="dt発注データ">[dt発注データ]</OutArgument>
+                <InArgument x:TypeArguments="s:DateTime" x:Key="date開始日">[date開始日]</InArgument>
+                <OutArgument x:TypeArguments="x:Boolean" x:Key="isログイン可否">[isログイン可否]</OutArgument>
+                <OutArgument x:TypeArguments="x:String" x:Key="strエラーメッセージ">[strエラーメッセージ]</OutArgument>
+              </ui:InvokeWorkflowFile.Arguments>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:InvokeWorkflowFile>
+            <FlowStep.Next>
+              <FlowStep x:Name="__ReferenceID5">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">85,375</av:Point>
+                    <av:Size x:Key="ShapeSize">110,70</av:Size>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="シーケンス" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_52">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </FlowStep>
+            </FlowStep.Next>
+          </FlowStep>
+        </FlowStep.Next>
+      </FlowStep>
+      <x:Reference>__ReferenceID4</x:Reference>
+      <x:Reference>__ReferenceID5</x:Reference>
+    </Flowchart>
+  </Sequence>
+</Activity>

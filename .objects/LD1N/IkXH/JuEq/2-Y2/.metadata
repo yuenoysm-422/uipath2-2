@@ -1,0 +1,13 @@
+﻿{
+  "Name": "検証ターゲット",
+  "Type": "Element",
+  "Id": "2-Y2OPg4DUyXTV18esX1zg",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/2-Y2OPg4DUyXTV18esX1zg",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/JuEqLQCXV0mNyX1VcRY6Lw",
+  "Created": "2026-02-13T02:22:29.9310591Z",
+  "Updated": "2026-02-13T02:22:29.9310591Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "メインメニュー",
+  "Type": "App",
+  "Id": "3irUhNsgd0O5rO0N8V_Czw",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/3irUhNsgd0O5rO0N8V_Czw",
+  "Created": "2025-07-17T06:03:15.5537478Z",
+  "Updated": "2025-07-17T06:03:15.5537478Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zOTm_CZfZkeIXgRjGk8PuA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="f0dbc1f2-45e1-4e51-a36a-2afc73066ea3" CvElementArea="70, 886, 176, 45" CvTextArea="84, 900, 60, 14" CvTextArgument="EUC Tool" CvType="Button" DesignTimeRectangle="73, 894, 170, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='EUC Tool' parentid='asidePanelAp' tag='SPAN' /&gt;" Guid="86c070e5-dcea-4b4e-bae1-0c33da7e9df3" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19c54a6385c236' title='TECHS-S NOA' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="196f901f2d28d1441f0cd51af52479ed.png" xmlns="">0CJVAy5gjU0evcJ1csmY8iw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

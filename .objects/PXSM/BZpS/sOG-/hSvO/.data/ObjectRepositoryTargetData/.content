@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3qUqYw_TwEehkX7VWTfwiQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" DesignTimeRectangle="73, 190, 1113, 510" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='modal-ExportOutputData' tag='DIV' type='' class='ts-d-Button-Absolute' aaname='                                                                                                  ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0f24cb63-096e-400f-923d-bc44443a6534" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19c54f3acd0f4' title='請求書確認用-TECHS-S NOA' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="-147, 182, 170, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='指示書' parentid='asidePanelAp' tag='A' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='指示書' /&gt;" Guid="a5e581fa-eb7a-4968-b4ee-604fb4b5cdd6" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="113a5e245f1ea13ebba49510762c4d9c.png" xmlns="">07iPRVYOo4ECdZSf11fSK0g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

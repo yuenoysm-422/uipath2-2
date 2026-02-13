@@ -1,0 +1,6 @@
+{
+  "Name": "発注_請求データ照合",
+  "ProjectType": "Process",
+  "Description": "空のプロジェクトです。",
+  "MainFile": "Main.xaml"
+}

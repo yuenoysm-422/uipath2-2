@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Wf0fvUOsGEqksEWMY40jKA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="252c4863-a1d0-4bb9-bae2-3c9ce0e538aa" CvElementArea="212, 115, 74, 22" CvTextArea="241, 120, 16, 11" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="212, 114, 75, 23" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='2' title='OK' /&gt;" Guid="5c51a546-9ab1-402e-bc93-4e43c0ba21f4" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' cls='#32770' title='納入即検収入力' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="de254e925072866293f8852d47e2b082.png" xmlns="">08W4KJ7tRzUq1tVBaxsy8iw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

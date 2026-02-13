@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="tm6laBtAiEqpbJPz_CynDQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html app='chrome.exe' htmlwindowname='19c54f3acd0f4' title='請求書確認用-TECHS-S NOA' /&gt;" Url="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

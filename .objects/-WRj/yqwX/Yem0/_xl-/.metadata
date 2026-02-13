@@ -1,0 +1,14 @@
+﻿{
+  "Name": "EUC Tool",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "_xl-F0AxfkOflz0G6h52Kw",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/_xl-F0AxfkOflz0G6h52Kw",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/Yem0MSLOhUenIKLOJbwLDw",
+  "Created": "2026-02-13T02:12:35.9272914Z",
+  "Updated": "2026-02-13T02:12:35.9272914Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

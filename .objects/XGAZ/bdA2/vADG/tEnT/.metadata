@@ -1,0 +1,13 @@
+﻿{
+  "Name": "クリック '請求書確認用-対象月以降'",
+  "Type": "Element",
+  "Id": "tEnTnNsDbE-t7aWZfNIIxw",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/tEnTnNsDbE-t7aWZfNIIxw",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/vADGJtN9bkSe5puPHI2ZkQ",
+  "Created": "2026-02-13T02:14:10.1168517Z",
+  "Updated": "2026-02-13T02:14:10.1168517Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

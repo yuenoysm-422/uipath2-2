@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OVaVe7uju0CCkRCAKuyNTw" Reference="fW6ShiAlQku33kVnKFGocA/bMWS5VuH00ucCs2vMRHDiw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5ef678cb-5921-465b-aebb-48039098544c" CvElementArea="521, 125, 100, 22" CvType="InputBox" DesignTimeRectangle="522, 127, 99, 20" FullSelectorArgument="&lt;wnd ctrlname='txtDeliYmd' /&gt;&lt;wnd ctrlname='txtDeliYmd' /&gt;" Guid="fbfabe98-4602-4baa-870e-17f20a26469d" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset Position="TopLeft" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="dfbb59886ae4020303403d0eb1b83496.png" xmlns="">0tKFXUH7bZ0ywPyDg8AD01Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

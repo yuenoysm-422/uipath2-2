@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9cnEKKzXVEeNObtFknfxHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7334b6d1-0014-4538-9d1f-f4cab0f45616" CvTextArea="519, 935, 51, 16" CvTextArgument="T£}(R)" CvType="Text" DesignTimeRectangle="490, 933, 112, 24" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='pnlFunction' /&gt;&lt;wnd ctrlname='btnRegist' /&gt;" Guid="cb1ce918-ed25-4141-a666-49612f1ddba5" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="57aeae04623d872248333dcd8dc6dadb.png" xmlns="">0zzvjS4z93kWvxQxL3fzm7g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

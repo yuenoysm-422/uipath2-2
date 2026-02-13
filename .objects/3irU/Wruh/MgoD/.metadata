@@ -1,0 +1,13 @@
+﻿{
+  "Name": "メインメニュー",
+  "Type": "Screen",
+  "Id": "MgoDjZRIkU2Jp6R67OKtZA",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/MgoDjZRIkU2Jp6R67OKtZA",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/Wruh6fvqW0W9WouDerHNGw",
+  "Created": "2025-07-17T06:03:15.5828003Z",
+  "Updated": "2025-07-17T06:03:15.5828003Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

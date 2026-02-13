@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="s6WGV1kwz06KAZOW81WsEA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="252c4863-a1d0-4bb9-bae2-3c9ce0e538aa" CvType="AnyWordGroup" DesignTimeRectangle="65, 59, 207, 15" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='65535' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="41ab0c7b-62db-4434-8158-3e046e364604" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' cls='#32770' title='納入即検収入力' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3abfb757198690bbac4000ce1e1430d2.png" xmlns="">09xNAWRF7SEGhAVb71iDzug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

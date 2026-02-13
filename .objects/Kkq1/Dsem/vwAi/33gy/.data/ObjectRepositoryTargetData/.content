@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZpGARh7UFUSAb2uco5ok1Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" DesignTimeRectangle="113, 610, 84, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='請求書確認用' parentid='asidePanelAp' tag='SPAN' /&gt;" Guid="cd1ae415-5cf7-437f-93b3-ed36c41efa8e" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19c54a6385c236' title='TECHS-S NOA' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5f3494a85afa72b39020f55115866678.png" xmlns="">0cLM0bAD4DU2NeBizbn2QNQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

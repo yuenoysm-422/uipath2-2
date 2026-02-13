@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9gU5YPNGxUS1I4urjsxyjA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="0fba3388-f284-47d1-ace6-002d78bfc9cd" CvElementArea="16, 195, 30, 27" CvType="Icon" DesignTimeRectangle="17, 194, 30, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;i' tag='I' /&gt;" Guid="aeac33d7-88db-4450-9c24-94cc62c14df8" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADPSURBVFhH7dShCgJBEMbxeyGb2bcQH8AiJi3aTthmEgWLNssltbjpklaLTZA72OATCAde+gy2GZDdss7BLPzLlPnB7l3SancgoYQO/pVCaAqhKYTWBMgWeeFQFg63o2Gz8M5YsR1ekBNKfM/rumaz8OOwZzu8IAfcqxrvqsbzsmCz8B7I2A4vSNwUQvsBmWNjc1ibI1uO2Cy8HWZshxdEzFcjBtLHMDWYpgbjQY/Nwpugy3Z4QeLWBIiYqxHzWMVAxPzQ4qYQmkJoCqEphPYBWizHS7+akZcAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19c54a6385c236' title='TECHS-S NOA' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d9394977a33a5a68a0ad2100d30af8c7.png" xmlns="">0Hn-v3SDuJk2jO-w_9Pt5-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

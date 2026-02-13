@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="74ItiH9AKkyktsXqggPVnQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" DesignTimeRectangle="56, 177, 219, 820" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='asidePanelAp' tag='DIV' /&gt;" Guid="44bcc12a-1d35-496a-a05c-0de246878553" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19c54a6385c236' title='TECHS-S NOA' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3810c322726a8bf3534ac797fab3767f.png" xmlns="">0vHaOkDicGkKsn-s-gFnpgA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

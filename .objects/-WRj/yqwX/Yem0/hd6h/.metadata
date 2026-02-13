@@ -1,0 +1,14 @@
+﻿{
+  "Name": "クリック 'EUC Tool'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hd6hMArpGEanJAduaMAZrg",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/hd6hMArpGEanJAduaMAZrg",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/Yem0MSLOhUenIKLOJbwLDw",
+  "Created": "2026-02-13T01:51:05.8366771Z",
+  "Updated": "2026-02-13T01:51:05.8366771Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.25.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

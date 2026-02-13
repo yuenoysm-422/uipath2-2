@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="F4vWS0xrS0KivA4OHpnIfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" DesignTimeRectangle="64, 311, 1787, 277" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ts-d-ListGroup' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='2' tag='DIV' /&gt;" Guid="0d20594f-b881-4941-b243-aaf4a7ff2baa" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19c54a6385c236' title='請求書確認用-TECHS-S NOA' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f59c4d0cb1ad23ab5e5c2f5d1ada8f26.png" xmlns="">06QDWAdkJ4kyS1uIBhyOseg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

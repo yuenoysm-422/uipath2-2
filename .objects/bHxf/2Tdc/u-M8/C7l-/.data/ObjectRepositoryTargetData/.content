@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NPSt4WXh4kSMY_Kro6tamg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e2953e24-2c36-478d-8b97-6febe322b123" CvTextArea="523, 152, 71, 14" CvTextArgument="0000017594" CvType="Text" DesignTimeRectangle="522, 151, 104, 20" FullSelectorArgument="&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;&lt;wnd ctrlname='txtSOrderSlipNo' /&gt;" Guid="12e49a1d-2452-4aae-adc8-e71fcbac5298" ScopeSelectorArgument="&lt;wnd app='technoa.techs.menu.exe' ctrlname='frmMenu' /&gt;&lt;wnd ctrlname='TIBS0345100' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="94f521ecef93d034fe9eaa745c06fae1.png" xmlns="">0RtJQUXjvl0S17Qb2YSfS_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

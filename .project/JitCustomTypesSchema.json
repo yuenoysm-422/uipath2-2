@@ -1,0 +1,205 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "ReadRangeConnections`1_1",
+        "hash": "ReadRangeConnections`1_1|DataTable|FIyKXkdNruI0F0DbmzC8cxGahFfKPNOldCWRuUjc",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "注文書明細ID",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "注文書明細ID",
+            "category": "Simplified"
+          },
+          {
+            "columnName": "注文書ID",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "注文書ID",
+            "category": "Simplified"
+          },
+          {
+            "columnName": "日付",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "日付",
+            "category": "Simplified"
+          },
+          {
+            "columnName": "取引先社名",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "取引先社名",
+            "category": "Simplified"
+          },
+          {
+            "columnName": "商品名",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "商品名",
+            "category": "Simplified"
+          },
+          {
+            "columnName": "注文番号",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "注文番号",
+            "category": "Simplified"
+          },
+          {
+            "columnName": "今回請求額",
+            "dataType": "System.String, System.Private.CoreLib",
+            "name": "今回請求額",
+            "category": "Simplified"
+          }
+        ],
+        "rowExtensionProperties": [
+          {
+            "columnName": "シート行のインデックス",
+            "dataType": "System.Int32, System.Private.CoreLib",
+            "descriptionKey": "General_RowExtensions_Property_SheetsRowIndex_Description",
+            "category": "Simplified"
+          }
+        ],
+        "nestedRowExtensionProperties": [
+          {
+            "parentColumnName": "注文書明細ID",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "注文書明細ID アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "注文書明細ID",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "注文書明細ID 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          },
+          {
+            "parentColumnName": "注文書ID",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "注文書ID アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "注文書ID",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "注文書ID 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          },
+          {
+            "parentColumnName": "日付",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "日付 アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "日付",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "日付 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          },
+          {
+            "parentColumnName": "取引先社名",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "取引先社名 アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "取引先社名",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "取引先社名 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          },
+          {
+            "parentColumnName": "商品名",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "商品名 アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "商品名",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "商品名 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          },
+          {
+            "parentColumnName": "注文番号",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "注文番号 アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "注文番号",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "注文番号 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          },
+          {
+            "parentColumnName": "今回請求額",
+            "extension": {
+              "columnName": "_アドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "今回請求額 アドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_Address_Description"
+            }
+          },
+          {
+            "parentColumnName": "今回請求額",
+            "extension": {
+              "columnName": "_列のアドレス",
+              "dataType": "System.String, System.Private.CoreLib",
+              "name": "今回請求額 列のアドレス",
+              "descriptionKey": "General_RowExtensions_Property_Column_ColumnAddress_Description"
+            }
+          }
+        ],
+        "resourceManager": {
+          "resourceManagerName": "UiPath.GSuite.Properties.UiPath.GSuite",
+          "resourceManagerAssemblyName": "UiPath.GSuite"
+        }
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "ReadRangeConnections`1_1|DataTable|YcR1g01PzJ8VTHAMeTdzHFB4BqpKcdcfBC35LxJyIs|DtfgLd08CWokExi6K1h0X3YWbe8WMbLcxuDVc|HT8aFX0uTakdBZzx1gQ7QazRUYM25L1273kAdp3Xng",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}

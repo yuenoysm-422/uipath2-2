@@ -1,0 +1,14 @@
+﻿{
+  "Name": "ES99100011 ： すでに検収が完了して…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "josKnqTua02GdlHHEP9dXA",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/josKnqTua02GdlHHEP9dXA",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/u-M8fearWUSwec_mtMK-dQ",
+  "Created": "2025-07-17T05:22:12.1117749Z",
+  "Updated": "2025-07-17T05:22:12.1117749Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

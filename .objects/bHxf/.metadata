@@ -1,0 +1,12 @@
+﻿{
+  "Name": "アプリケーションブラウザーを使用",
+  "Type": "App",
+  "Id": "bHxfhx2oCUyMPEzCcJkaVg",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/bHxfhx2oCUyMPEzCcJkaVg",
+  "Created": "2025-07-17T04:53:35.6640849Z",
+  "Updated": "2025-07-17T04:53:35.6640849Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

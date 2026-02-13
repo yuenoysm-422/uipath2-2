@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="8iWPYxDmIkOj8zqPFrqzEA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1936, 1048" FilePath="C:\Program Files (x86)\Technoa\EUCTOOL\technoa.euc_menu.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH3SURBVDhPtVNLS1tBFJ5fIAgiiqGClC4LXbrrQhddWEEQaaybJmRh3BQFlWy6sUQFRWkrQU2hYimxIIibNBAfC400SQlJtCWMuhB8ECfJNUweej3yTY30phQL4geHO3fmfN95zBnG7gtxqdvCms4ZY57ys1sRl7orrOm0kTonfBljDeU+f2G9cFnpz160Y/3o1UefP1nk/mSRYGFNF4wx22ZG59dro2Bc6r641Gk3R4jqfND1ybPI03z5sECLB3llyAb/EPy6fdxvEJj5vgdl5QSDk/eoQO+4pIFAiqyrp9SzlaG3P3P02P6F6jqmmgwCFc1vQOIgg/h5T9JQJKNIIL9YS5E1qFHvttpHY1FC5Z8aznrzB+FPFgXIfRtCEZUFNbL8yJI9JpWAY0fScEJCxGYQGf22E/QeFYQzlqWBiEbdoTOyBNKKbAmkxbO5X8IekwICKGVwZR8ivwXQRKR/XTOHE6IhKgQanVtUa/bQ08kABETH+zVe3TKC672J7huPnPCXs5tBU6ebzPNRURKAdYfOxPPZqMvU6eY4r2mbABkl3MCFRla1jiEtOJJ99YD37ubIkcgjZdEyHcJE9te0TWAO1LyUA5ulprQ/eb0gHIm8sHqiHFfX0OUu1Wzo/j9R1Tpmezi4hDtHuoj+f8QyYGBufwd3wRVK0nfXrx8ZMgAAAABJRU5ErkJggg==" Selector="&lt;wnd app='technoa.euc_menu.exe' ctrlname='frmEUC_Menu' /&gt;" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="67fb89085d36078c836a533bfb246f55.png" xmlns="">0YSpFCYOE5UWyeCUrXu_0ng</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
