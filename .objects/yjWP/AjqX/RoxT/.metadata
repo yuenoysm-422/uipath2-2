@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome TECHS-S NOA",
+  "Type": "Screen",
+  "Id": "RoxT3JCRPkypBbdf1CY0DQ",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/RoxT3JCRPkypBbdf1CY0DQ",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/AjqXMpC-UEWxCX8-Dfg_Kg",
+  "Created": "2026-03-03T01:14:52.5469402Z",
+  "Updated": "2026-03-03T01:14:52.5469402Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

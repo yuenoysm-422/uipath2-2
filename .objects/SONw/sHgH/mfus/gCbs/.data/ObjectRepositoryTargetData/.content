@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="buH8URhcU0a6fRKsVn3TOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="8b009076-310a-4b07-b0f1-46d9c9a1497e" CvElementArea="230, 291, 127, 28" CvType="InputBox" DesignTimeRectangle="231, 293, 125, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='13' tag='INPUT' type='text' class='ts-Input ts-Text-CdSearch ts-Len-Wd10 ts-Required-Any ts-ControlLock' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="bb03adf7-4578-4f32-a21e-c0924ebd2df2" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001_DeliInfo_00_Grid$CostSecCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8b009076-310a-4b07-b0f1-46d9c9a1497e" CvTextArea="170, 299, 8, 10" CvTextArgument="1" CvType="Text" DesignTimeRectangle="87, 292, 140, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='発注伝票№' class='ts-Label' tag='LABEL' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='発注伝票№&amp;#xA;１' /&gt;" Guid="26b811b8-33af-4eb4-8dfc-7f66d7a2f945" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d9b7d8deb921699e690d54ec4379f194.jpg" xmlns="">0iKhLoBxPCkWm7CuA8JEqcw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

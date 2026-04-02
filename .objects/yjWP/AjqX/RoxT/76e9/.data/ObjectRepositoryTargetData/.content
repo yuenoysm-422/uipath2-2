@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xdnQrQL7f0W-tSTtBgzoHw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="1e9bb97b-b631-4cc3-ae10-be5e7a112449" CvElementArea="230, 292, 127, 27" CvType="InputBox" DesignTimeRectangle="231, 293, 125, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='13' tag='INPUT' type='text' class='ts-Input ts-Text-CdSearch ts-Len-Wd10 ts-Required-Any' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a212186d-808a-44ff-90ff-58f367436465" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1e9bb97b-b631-4cc3-ae10-be5e7a112449" CvTextArea="170, 299, 8, 10" CvTextArgument="1" CvType="Text" DesignTimeRectangle="87, 292, 140, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='発注伝票№' class='ts-Label' tag='LABEL' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='発注伝票№&amp;#xA;１' /&gt;" Guid="86f4725e-9d1e-40fb-8b22-653244ef54b6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="eae1bff3a5f3b6314e77d8b28d958289.jpg" xmlns="">0IrxWfPkfqUOIzYoLVQXmRA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

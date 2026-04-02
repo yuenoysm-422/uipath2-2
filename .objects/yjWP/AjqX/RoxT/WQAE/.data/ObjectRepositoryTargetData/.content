@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P0CsghBc-kyTchw8uFLtbg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="7924e5aa-f795-4d0c-ade3-c8da05422b37" CvElementArea="229, 264, 100, 28" CvType="InputBox" DesignTimeRectangle="231, 265, 98, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='12' tag='INPUT' type='text' class='ts-Input ts-Date ts-Required hasDatepicker' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a458df0d-055e-4658-9170-e43354f14040" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cd560485712f' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7924e5aa-f795-4d0c-ade3-c8da05422b37" CvTextArea="89, 269, 62, 17" CvTextArgument="MAB d" CvType="Text" DesignTimeRectangle="87, 264, 140, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='納入日' tag='LABEL' type='' class='ts-Label ts-Key-Group' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='納入日&amp;#xA;必' /&gt;" Guid="93362bd0-ddaa-4ccc-991d-3d56e83712c9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8ad990bd115c1e5bf1c014bdb5fef176.jpg" xmlns="">01JNfJAuy2UGMEaLLpd8STA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

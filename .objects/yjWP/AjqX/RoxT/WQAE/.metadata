@@ -1,0 +1,14 @@
+﻿{
+  "Name": "納入日必",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "WQAE_tocCEuOVnNcyJmF_A",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/WQAE_tocCEuOVnNcyJmF_A",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/RoxT3JCRPkypBbdf1CY0DQ",
+  "Created": "2026-03-10T02:52:40.8845161Z",
+  "Updated": "2026-03-10T02:52:40.8845161Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

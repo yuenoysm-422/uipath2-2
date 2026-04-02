@@ -1,0 +1,14 @@
+﻿{
+  "Name": "登録(R)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ZyOzVdJhuUy0Eqidu2kIzw",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/ZyOzVdJhuUy0Eqidu2kIzw",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/RoxT3JCRPkypBbdf1CY0DQ",
+  "Created": "2026-03-03T01:54:25.9667904Z",
+  "Updated": "2026-03-03T01:54:25.9667904Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

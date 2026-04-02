@@ -1,0 +1,14 @@
+﻿{
+  "Name": "検証ターゲット",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "gCbsBOi42kOJ7MVNdUUNzg",
+  "Reference": "fW6ShiAlQku33kVnKFGocA/gCbsBOi42kOJ7MVNdUUNzg",
+  "ParentRef": "fW6ShiAlQku33kVnKFGocA/mfus25tW10exzutV3VPa7Q",
+  "Created": "2026-03-03T02:00:58.4901057Z",
+  "Updated": "2026-03-03T02:00:58.4901057Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

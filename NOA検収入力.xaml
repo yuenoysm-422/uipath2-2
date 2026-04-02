@@ -1,0 +1,644 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="NOA検収入力" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:t="clr-namespace:TECHS_NOA操作;assembly=TECHS-NOA操作" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:共="clr-namespace:共通処理;assembly=共通処理">
+  <x:Members>
+    <x:Property Name="str処理結果" Type="OutArgument(x:String)" />
+    <x:Property Name="errBRE" Type="OutArgument(ui:BusinessRuleException)" />
+    <x:Property Name="dt照合OK" Type="InOutArgument(sd:DataTable)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>NOA検収入力_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>共通処理</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>共通処理.Core</AssemblyReference>
+      <AssemblyReference>共通処理</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.GSuite.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Flowchart DisplayName="NOA検収入力" sap:VirtualizedContainerService.HintSize="1109,692" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+    <Flowchart.Variables>
+      <Variable x:TypeArguments="x:Int32" Name="int入力数">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="ui:UiElement" Name="ui_TECHSNOAブラウザ" />
+    </Flowchart.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <av:Size x:Key="ShapeSize">50,50</av:Size>
+        <av:Point x:Key="ShapeLocation">615,35</av:Point>
+        <av:PointCollection x:Key="ConnectorLocation">640,85 640,130</av:PointCollection>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Flowchart.StartNode>
+      <x:Reference>__ReferenceID6</x:Reference>
+    </Flowchart.StartNode>
+    <FlowDecision x:Name="__ReferenceID6" Condition="[dt照合OK.RowCount() &gt; 0]" DisplayName="dt照合OKあり" sap:VirtualizedContainerService.HintSize="60,60" sap2010:WorkflowViewState.IdRef="FlowDecision_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <av:Point x:Key="ShapeLocation">610,130</av:Point>
+          <av:Size x:Key="ShapeSize">60,60</av:Size>
+          <av:PointCollection x:Key="TrueConnector">640,190 640,235</av:PointCollection>
+          <av:PointCollection x:Key="FalseConnector">670,160 1045,160</av:PointCollection>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <FlowDecision.True>
+        <FlowStep x:Name="__ReferenceID1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <av:Point x:Key="ShapeLocation">585,235</av:Point>
+              <av:Size x:Key="ShapeSize">110,70</av:Size>
+              <av:PointCollection x:Key="ConnectorLocation">640,305 640,350</av:PointCollection>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <t:TECHS_NOAログイン DisplayName="TECHS-NOAログイン" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="TECHS_NOAログイン_2" errBRE="[errBRE]" ui_TECHSNOAブラウザ="[ui_TECHSNOAブラウザ]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </t:TECHS_NOAログイン>
+          <FlowStep.Next>
+            <FlowDecision x:Name="__ReferenceID2" Condition="[errBRE Is Nothing]" DisplayName="ログイン成功" sap:VirtualizedContainerService.HintSize="60,60" sap2010:WorkflowViewState.IdRef="FlowDecision_2">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <av:Point x:Key="ShapeLocation">610,350</av:Point>
+                  <av:Size x:Key="ShapeSize">60,60</av:Size>
+                  <av:PointCollection x:Key="TrueConnector">640,410 640,455</av:PointCollection>
+                  <av:PointCollection x:Key="FalseConnector">670,380 785,380</av:PointCollection>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <FlowDecision.True>
+                <FlowStep x:Name="__ReferenceID4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <av:Point x:Key="ShapeLocation">585,455</av:Point>
+                      <av:Size x:Key="ShapeSize">110,70</av:Size>
+                      <av:PointCollection x:Key="ConnectorLocation">640,525 640,575</av:PointCollection>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Sequence DisplayName="検収入力" sap:VirtualizedContainerService.HintSize="621,5596" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:String" Name="str前月末日" />
+                      <Variable x:TypeArguments="s:DateTime" Name="date今月1日" />
+                      <Variable x:TypeArguments="ui:UiElement" Name="ui_発注伝票No入力" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:AddDataColumn x:TypeArguments="x:Object" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="入力結果" DataTable="[dt照合OK]" DisplayName="データ列を追加" sap:VirtualizedContainerService.HintSize="587,221" sap2010:WorkflowViewState.IdRef="AddDataColumn`1_1" />
+                    <共:_1日を計算 DisplayName="1日を計算" sap:VirtualizedContainerService.HintSize="587,175" sap2010:WorkflowViewState.IdRef="_1日を計算_1" date該当日="[date今月1日]" int月移動="0" />
+                    <ui:MultipleAssign DisplayName="複数代入" sap:VirtualizedContainerService.HintSize="587,149" sap2010:WorkflowViewState.IdRef="MultipleAssign_4">
+                      <ui:MultipleAssign.AssignOperations>
+                        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+                            <ui:AssignOperation.To>
+                              <OutArgument x:TypeArguments="x:String">[str前月末日]</OutArgument>
+                            </ui:AssignOperation.To>
+                            <ui:AssignOperation.Value>
+                              <InArgument x:TypeArguments="x:String">[date今月1日.AddDays(-1).ToString("yyyy/MM/dd")]</InArgument>
+                            </ui:AssignOperation.Value>
+                          </ui:AssignOperation>
+                        </scg:List>
+                      </ui:MultipleAssign.AssignOperations>
+                    </ui:MultipleAssign>
+                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" ContinueOnError="True" DisplayName="Chrome TECHS-S NOA" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="587,4878" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InUiElement="[ui_TECHSNOAブラウザ]" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" OutUiElement="[ui_TECHSNOAブラウザ]" ScopeGuid="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V2">
+                      <uix:NApplicationCard.Body>
+                        <ActivityAction x:TypeArguments="x:Object">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="実行" sap:VirtualizedContainerService.HintSize="585,4747" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:String" Name="str属性" />
+                              <Variable x:TypeArguments="ui:UiElement" Name="ui_登録ボタン" />
+                              <Variable x:TypeArguments="x:String" Name="str検収済み" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Sequence DisplayName="納入即検収画面を開く" sap:VirtualizedContainerService.HintSize="551,1710" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <Sequence DisplayName="最初に仕入入力を開く" sap:VirtualizedContainerService.HintSize="450,1185" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NHover DisplayName="ホバー ''I''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,250" sap2010:WorkflowViewState.IdRef="NHover_2" InteractionMode="SameAsCard" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                  <uix:NHover.Target>
+                                    <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="2fcd47cc-c0b5-43c2-acd7-c141f1cff739" CvElementArea="16, 195, 30, 27" CvType="Icon" DesignTimeRectangle="17, 194, 30, 30" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;i' tag='I' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='I' class='bx bx-list-ul' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="8012899f-529a-4a1e-8c37-13b35677af78" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADPSURBVFhH7dShCgJBEMbxeyGb2bcQH8AiJi3aTthmEgWLNssltbjpklaLTZA72OATCAde+gy2GZDdss7BLPzLlPnB7l3SancgoYQO/pVCaAqhKYTWBMgWeeFQFg63o2Gz8M5YsR1ekBNKfM/rumaz8OOwZzu8IAfcqxrvqsbzsmCz8B7I2A4vSNwUQvsBmWNjc1ibI1uO2Cy8HWZshxdEzFcjBtLHMDWYpgbjQY/Nwpugy3Z4QeLWBIiYqxHzWMVAxPzQ4qYQmkJoCqEphPYBWizHS7+akZcAAAAASUVORK5CYII=" InformativeScreenshot="bc3b96122a112a96eadf69c06b904a3b.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='TECHS-S NOA' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NHover.Target>
+                                </uix:NHover>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''I''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="2fcd47cc-c0b5-43c2-acd7-c141f1cff739" CvElementArea="16, 195, 30, 27" CvType="Icon" DesignTimeRectangle="17, 194, 30, 30" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;i' tag='I' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' tag='I' class='bx bx-list-ul' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d64bf9d1-6c02-4833-ac82-a75c4f449927" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADPSURBVFhH7dShCgJBEMbxeyGb2bcQH8AiJi3aTthmEgWLNssltbjpklaLTZA72OATCAde+gy2GZDdss7BLPzLlPnB7l3SancgoYQO/pVCaAqhKYTWBMgWeeFQFg63o2Gz8M5YsR1ekBNKfM/rumaz8OOwZzu8IAfcqxrvqsbzsmCz8B7I2A4vSNwUQvsBmWNjc1ibI1uO2Cy8HWZshxdEzFcjBtLHMDWYpgbjQY/Nwpugy3Z4QeLWBIiYqxHzWMVAxPzQ4qYQmkJoCqEphPYBWizHS7+akZcAAAAASUVORK5CYII=" InformativeScreenshot="afee4d2a2fed0ef89d926519da26fbb9.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='TECHS-S NOA' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''仕入業務''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="637e5c5c-8271-4f17-94b9-bdcd1c915b63" CvElementArea="70, 546, 175, 44" CvType="Button" DesignTimeRectangle="73, 554, 170, 27" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='仕入業務' parentid='asidePanelAp' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='仕入業務' parentid='asidePanelAp' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='仕入業務' /&gt;" Guid="e97e5621-0667-417e-ae3a-abf1037d78e2" InformativeScreenshot="b243c949f93f4706b42c4d4c35c383cb.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='TECHS-S NOA' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''仕入入力''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="637e5c5c-8271-4f17-94b9-bdcd1c915b63" CvElementArea="70, 593, 175, 45" CvType="Button" DesignTimeRectangle="113, 598, 56, 26" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='仕入入力' parentid='asidePanelAp' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='仕入入力' parentid='asidePanelAp' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='仕入入力' /&gt;" Guid="05865d12-0cbb-4477-90ad-e9651239b63d" InformativeScreenshot="1882ca5cff121a63fc0413269c2ae02f.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='TECHS-S NOA' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                                <uix:NHover DisplayName="ホバー ''I''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,241" sap2010:WorkflowViewState.IdRef="NHover_3" InteractionMode="SameAsCard" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                  <uix:NHover.Target>
+                                    <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="b40eb817-6fff-40a9-8523-e4983bef2eea" CvElementArea="1605, 137, 28, 28" CvType="Icon" DesignTimeRectangle="1607, 140, 24, 24" DesignTimeScaleFactor="1" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='3' parentid='navArea' tag='I' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='navArea' tag='I' class='bx bxs-cog' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a40281bb-067f-42f1-9326-82d2f340c65b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGGSURBVEhL7VXLSsNAFO0fufcj/AA3Lv0EF2661JW4dCGCCqJdahEVdKVSpcVVaVXQxgpFwUhpbaTJXDkjA83NnTbRGLLwwoFwH+dkJnMmham5HcoSBZ74a+RXcHq+RKXTO2q03qjpuBp4Rg413m9DbMHFtUvqDYbEAznUeL8N+RE8vnLovv1OxfWKRqvTJaW4HOkcaqYPM5jlfGMFl7er9OF9ryYIFPm+oMQiUEoD4X36tLp3E+EVBWcWDuj2yeV8iQMc4OL8EcHNwwYN/YDP68AC3K5HteaLBp6lbUaAA1ycPyQ4Wzyi59cen9WBrS1fPIYsgGfkUJMCXOC0CgJntbb4zSr1jug35FDjAQ5w8f6IILC0VaX+iAVwCFZ25UMAoIYeE5gFB++zCnLPTfJakn5REG88GHnjpCvErK0/IpjpN5x0Sk+unfRPaRwfmr/Fr30IZH7TAD+5S9FjtjbRXWqQ6d9CAveaiXGek5BfQVhgo1yn/fOHEJCT/GlDbMG08C+YOr4AVqF/NuwlEOUAAAAASUVORK5CYII=" InformativeScreenshot="d8c489deffbdbf2bd9233513edebcf08.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NHover.Target>
+                                </uix:NHover>
+                              </Sequence>
+                              <Sequence DisplayName="操作欄を「納入即検収」へ変更する" sap:VirtualizedContainerService.HintSize="450,429" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NSelectItem DisplayName="項目を選択 ''操作必''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,204" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="納入即検収 [伝票]" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                  <uix:NSelectItem.Items>
+                                    <scg:List x:TypeArguments="x:String" Capacity="6">
+                                      <x:String>納入 [伝票]</x:String>
+                                      <x:String>納入 [一括]</x:String>
+                                      <x:String>納入即検収 [伝票]</x:String>
+                                      <x:String>納入即検収 [一括]</x:String>
+                                      <x:String>検収 [伝票]</x:String>
+                                      <x:String>検収 [一括]</x:String>
+                                    </scg:List>
+                                  </uix:NSelectItem.Items>
+                                  <uix:NSelectItem.Target>
+                                    <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="c93e6d55-afc8-4eab-86ac-ed405d29547f" CvElementArea="312, 178, 142, 30" CvType="InputBox" DesignTimeRectangle="313, 180, 140, 27" DesignTimeScaleFactor="1" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl name='UIOpeSubCd' tag='SELECT' /&gt;" FuzzySelectorArgument="&lt;webctrl name='UIOpeSubCd' tag='SELECT' type='' class='ts-Listbox-Input--Adj' aaname='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b0d0fee8-f281-458c-8d0a-95cd90935a89" InformativeScreenshot="cec3f0a4f2a472e96500c86ea9175c9a.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                                      <uix:TargetAnchorable.Anchors>
+                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                          <uix:Target CVScreenId="c93e6d55-afc8-4eab-86ac-ed405d29547f" CvTextArea="81, 185, 49, 16" CvTextArgument="IE d" CvType="Text" DesignTimeRectangle="79, 180, 140, 27" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='操作' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='操作' tag='LABEL' type='' class='ts-Label' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='操作&amp;#xA;必' /&gt;" Guid="8ca5de55-4e83-4571-941f-cbd4ccc13131" SearchSteps="FuzzySelector, CV" />
+                                        </scg:List>
+                                      </uix:TargetAnchorable.Anchors>
+                                      <uix:TargetAnchorable.PointOffset>
+                                        <uix:PointOffset />
+                                      </uix:TargetAnchorable.PointOffset>
+                                    </uix:TargetAnchorable>
+                                  </uix:NSelectItem.Target>
+                                </uix:NSelectItem>
+                                <ui:WaitUiElementAppear WaitActive="{x:Null}" DisplayName="要素を探す 'INPUT  m0504001-SOrderS...'" FoundElement="[ui_発注伝票No入力]" sap:VirtualizedContainerService.HintSize="416,134" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1" WaitVisible="True">
+                                  <ui:WaitUiElementAppear.Target>
+                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="cdd538fb-53ec-462f-ad4a-56af67abe9d0" InformativeScreenshot="a55942ddd5d4789933e3d495ed8fefb6" Selector="&lt;webctrl aaname='支払取引' class='ts-Label' tag='LABEL' /&gt;">
+                                      <ui:Target.TimeoutMS>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:Target.TimeoutMS>
+                                      <ui:Target.WaitForReady>
+                                        <InArgument x:TypeArguments="ui:WaitForReady" />
+                                      </ui:Target.WaitForReady>
+                                    </ui:Target>
+                                  </ui:WaitUiElementAppear.Target>
+                                </ui:WaitUiElementAppear>
+                              </Sequence>
+                            </Sequence>
+                            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dt照合OK]" DisplayName="繰り返し (データ テーブルの各行)" sap:VirtualizedContainerService.HintSize="551,2977" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                              <ui:ForEachRow.Body>
+                                <ActivityAction x:TypeArguments="sd:DataRow">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="本文" sap:VirtualizedContainerService.HintSize="549,2800" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 '納入日必'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="515,250" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Text="[str前月末日]" Version="V5">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="7924e5aa-f795-4d0c-ade3-c8da05422b37" ContentHash="P0CsghBc-kyTchw8uFLtbg" CvElementArea="229, 264, 100, 28" CvType="InputBox" DesignTimeRectangle="231, 265, 98, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='12' tag='INPUT' type='text' class='ts-Input ts-Date ts-Required hasDatepicker' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a458df0d-055e-4658-9170-e43354f14040" InformativeScreenshot="8ad990bd115c1e5bf1c014bdb5fef176.jpg" IsResponsive="True" Reference="fW6ShiAlQku33kVnKFGocA/WQAE_tocCEuOVnNcyJmF_A" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cd560485712f' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                              <uix:Target CVScreenId="7924e5aa-f795-4d0c-ade3-c8da05422b37" CvTextArea="89, 269, 62, 17" CvTextArgument="MAB d" CvType="Text" DesignTimeRectangle="87, 264, 140, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='納入日' tag='LABEL' type='' class='ts-Label ts-Key-Group' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='納入日&amp;#xA;必' /&gt;" Guid="93362bd0-ddaa-4ccc-991d-3d56e83712c9" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NTypeInto.Target>
+                                      <uix:NTypeInto.VerifyOptions>
+                                        <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        </uix:VerifyExecutionTypeIntoOptions>
+                                      </uix:NTypeInto.VerifyOptions>
+                                    </uix:NTypeInto>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="文字を入力 ''発注伝票№１''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="515,250" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Text="[CurrentRow(&quot;発注伝票No&quot;).ToString]" Version="V5">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="2738f821-c2dc-45d5-acf1-a1d02195f164" CvElementArea="230, 292, 127, 27" CvType="InputBox" DesignTimeRectangle="231, 293, 125, 25" DesignTimeScaleFactor="1" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tabindex='13' tag='INPUT' type='text' /&gt;" FuzzySelectorArgument="&lt;webctrl tabindex='13' tag='INPUT' type='text' class='ts-Input ts-Text-CdSearch ts-Len-Wd10 ts-Required-Any' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="7b3d5f34-b9a5-49b8-9705-be5a0da45750" InformativeScreenshot="3e09c3d0bec55cadff156cff3d1c6820.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CVScreenId="2738f821-c2dc-45d5-acf1-a1d02195f164" CvTextArea="170, 299, 8, 10" CvTextArgument="1" CvType="Text" DesignTimeRectangle="87, 292, 140, 27" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='発注伝票№' class='ts-Label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='発注伝票№' class='ts-Label' tag='LABEL' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='発注伝票№&amp;#xA;１' /&gt;" Guid="0875725e-a96d-4ab6-b272-acf09fd9d9e1" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                          <uix:TargetAnchorable.PointOffset>
+                                            <uix:PointOffset />
+                                          </uix:TargetAnchorable.PointOffset>
+                                        </uix:TargetAnchorable>
+                                      </uix:NTypeInto.Target>
+                                      <uix:NTypeInto.VerifyOptions>
+                                        <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                          <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <InArgument x:TypeArguments="x:Boolean" />
+                                          </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                            <InArgument x:TypeArguments="x:Double" />
+                                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        </uix:VerifyExecutionTypeIntoOptions>
+                                      </uix:NTypeInto.VerifyOptions>
+                                    </uix:NTypeInto>
+                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="キーボード ショートカット" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="515,261" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
+                                    <uix:NGetText ContinueOnError="True" DisplayName="検収済みか確認" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="515,147" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" TextString="[str検収済み]" Timeout="3" Version="V5">
+                                      <uix:NGetText.Target>
+                                        <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" DesignTimeRectangle="712, 453, 498, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ts-Dialog--Msg' parentid='uc-popUpDialog-1' tag='DIV' /&gt;" Guid="031c0d41-11a2-4633-bda2-853c4ae3d395" InformativeScreenshot="a272cff36cbc73930a88daace8d72dff.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-SOrderSlipNo-00-Input$SOrderSlipNo$0$' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                                          <uix:TargetAnchorable.PointOffset>
+                                            <uix:PointOffset />
+                                          </uix:TargetAnchorable.PointOffset>
+                                        </uix:TargetAnchorable>
+                                      </uix:NGetText.Target>
+                                    </uix:NGetText>
+                                    <If Condition="[str検収済み = &quot;&quot;]" DisplayName="条件分岐 (if)" sap:VirtualizedContainerService.HintSize="515,1662" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <If.Then>
+                                        <Sequence DisplayName="Then：登録する" sap:VirtualizedContainerService.HintSize="513,1087" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                          <Sequence.Variables>
+                                            <Variable x:TypeArguments="x:String" Default="[DateTime.Now.ToString(&quot;yyyy/MM/01&quot;)]" Name="str_納入日" />
+                                          </Sequence.Variables>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''全件表示(W)''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="479,198" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="95482bfb-c67c-4d90-9206-007d14bb30c5" CvElementArea="1676, 426, 144, 32" CvTextArea="1717, 434, 86, 20" CvTextArgument="£f455(W)" CvType="Button" DesignTimeRectangle="1677, 429, 140, 27" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='rowAllRecord' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='rowAllRecord' tag='BUTTON' type='' class='ts-Button-Sub' aaname='全件表示(W)' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='全件表示(&amp;#xA;W&amp;#xA;)' /&gt;" Guid="f6040e09-8dbd-4e01-aa91-1b459f053d86" InformativeScreenshot="efa6456e8ec69797133243ea2baa0f1c.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-SOrderDNo-00-Input$SOrderDNo$0$' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                                <uix:TargetAnchorable.PointOffset>
+                                                  <uix:PointOffset />
+                                                </uix:TargetAnchorable.PointOffset>
+                                              </uix:TargetAnchorable>
+                                            </uix:NClick.Target>
+                                          </uix:NClick>
+                                          <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="aastate" DisplayName="属性を取得 '登録(R)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="479,205" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_2" OutUiElement="[ui_登録ボタン]" Result="[str属性]" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                            <uix:NGetAttributeGeneric.Target>
+                                              <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="dc3a21d3-ba50-4b3a-acb9-cc6b9a5b3127" ContentHash="vjeoaF0smECeHBKhrbdqZQ" CvElementArea="1737, 177, 154, 38" CvTextArea="1800, 189, 55, 19" CvTextArgument="29R(R)" CvType="Button" DesignTimeRectangle="1739, 180, 150, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ts-Button-Main' parentid='bizHeaderArea' tag='BUTTON' /&gt;" Guid="07a69afe-6d33-414a-a65c-20ab8dfd1cd9" InformativeScreenshot="f59840370d8ea1a26ca04c1578c33bc2.jpg" Reference="fW6ShiAlQku33kVnKFGocA/ZyOzVdJhuUy0Eqidu2kIzw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001_DeliInfo_00_Grid$CostSecCd$0$' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:NGetAttributeGeneric.Target>
+                                          </uix:NGetAttributeGeneric>
+                                          <ui:WaitAttribute TimeoutMS="{x:Null}" Attribute="aastate" AttributeValue="[&quot;enabled&quot;]" DisplayName="属性を待つ" Element="[ui_登録ボタン]" sap:VirtualizedContainerService.HintSize="479,175" sap2010:WorkflowViewState.IdRef="WaitAttribute_2" />
+                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''登録(R)''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="479,270" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="b770f560-31ab-4404-bd55-948e81e54a5d" CvElementArea="1737, 177, 154, 38" CvTextArea="1800, 189, 55, 19" CvTextArgument="29R(R)" CvType="Button" DesignTimeRectangle="1739, 180, 150, 34" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ts-Button-Main' parentid='bizHeaderArea' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl class='ts-Button-Main' parentid='bizHeaderArea' tag='BUTTON' type='button' aaname='登録(R)' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='登録(&amp;#xA;R&amp;#xA;)' /&gt;" Guid="952f06c0-3e3e-41e5-b190-cbe9e1dab031" InformativeScreenshot="15fcfb9d723ef59296d5fc967f7a4e2f.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001_DeliInfo_00_Grid$CostSecCd$0$' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                                <uix:TargetAnchorable.PointOffset>
+                                                  <uix:PointOffset />
+                                                </uix:TargetAnchorable.PointOffset>
+                                              </uix:TargetAnchorable>
+                                            </uix:NClick.Target>
+                                            <uix:NClick.VerifyOptions>
+                                              <uix:VerifyExecutionOptions DisplayName="検証ターゲット" Mode="TextChanges">
+                                                <uix:VerifyExecutionOptions.Retry>
+                                                  <InArgument x:TypeArguments="x:Boolean" />
+                                                </uix:VerifyExecutionOptions.Retry>
+                                                <uix:VerifyExecutionOptions.Target>
+                                                  <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="8b009076-310a-4b07-b0f1-46d9c9a1497e" ContentHash="buH8URhcU0a6fRKsVn3TOw" CvElementArea="230, 291, 127, 28" CvType="InputBox" DesignTimeRectangle="231, 293, 125, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='13' tag='INPUT' type='text' class='ts-Input ts-Text-CdSearch ts-Len-Wd10 ts-Required-Any ts-ControlLock' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="bb03adf7-4578-4f32-a21e-c0924ebd2df2" InformativeScreenshot="d9b7d8deb921699e690d54ec4379f194.jpg" IsResponsive="True" Reference="fW6ShiAlQku33kVnKFGocA/gCbsBOi42kOJ7MVNdUUNzg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001_DeliInfo_00_Grid$CostSecCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target CVScreenId="8b009076-310a-4b07-b0f1-46d9c9a1497e" CvTextArea="170, 299, 8, 10" CvTextArgument="1" CvType="Text" DesignTimeRectangle="87, 292, 140, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='発注伝票№' class='ts-Label' tag='LABEL' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='発注伝票№&amp;#xA;１' /&gt;" Guid="26b811b8-33af-4eb4-8dfc-7f66d7a2f945" SearchSteps="FuzzySelector, CV" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:VerifyExecutionOptions.Target>
+                                                <uix:VerifyExecutionOptions.Timeout>
+                                                  <InArgument x:TypeArguments="x:Double" />
+                                                </uix:VerifyExecutionOptions.Timeout>
+                                              </uix:VerifyExecutionOptions>
+                                            </uix:NClick.VerifyOptions>
+                                          </uix:NClick>
+                                          <ui:MultipleAssign DisplayName="複数代入" sap:VirtualizedContainerService.HintSize="479,175" sap2010:WorkflowViewState.IdRef="MultipleAssign_3">
+                                            <ui:MultipleAssign.AssignOperations>
+                                              <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                                                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                                                  <ui:AssignOperation.To>
+                                                    <OutArgument x:TypeArguments="x:Object">[CurrentRow("入力結果")]</OutArgument>
+                                                  </ui:AssignOperation.To>
+                                                  <ui:AssignOperation.Value>
+                                                    <InArgument x:TypeArguments="x:Object">["入力成功"]</InArgument>
+                                                  </ui:AssignOperation.Value>
+                                                </ui:AssignOperation>
+                                                <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+                                                  <ui:AssignOperation.To>
+                                                    <OutArgument x:TypeArguments="x:Int32">[int入力数]</OutArgument>
+                                                  </ui:AssignOperation.To>
+                                                  <ui:AssignOperation.Value>
+                                                    <InArgument x:TypeArguments="x:Int32">[int入力数 + 1]</InArgument>
+                                                  </ui:AssignOperation.Value>
+                                                </ui:AssignOperation>
+                                              </scg:List>
+                                            </ui:MultipleAssign.AssignOperations>
+                                          </ui:MultipleAssign>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="513,432" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="クリック ''ＯＫ''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="479,198" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2b56bcc5-6ab5-4972-9800-182540ce80e6" Version="V5">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="cf815104-48b9-4474-9150-b9c4b4531cd9" CvElementArea="929, 507, 59, 38" CvTextArea="947, 520, 26, 14" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="931, 509, 57, 35" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='uc-popUpDialog-1' tag='BUTTON' type='button' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='uc-popUpDialog-1' tag='BUTTON' type='button' class='ui-button ui-corner-all ui-widget ts-Alert--Ok' aaname='ＯＫ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='ＯＫ' /&gt;" Guid="ef294fd6-4b02-495c-bb50-df6ed1f778c5" InformativeScreenshot="07c6d5fa7ba2969e06ed2f444d42942c.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-SOrderDNo-00-Input$SOrderDNo$0$' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                                <uix:TargetAnchorable.PointOffset>
+                                                  <uix:PointOffset />
+                                                </uix:TargetAnchorable.PointOffset>
+                                              </uix:TargetAnchorable>
+                                            </uix:NClick.Target>
+                                          </uix:NClick>
+                                          <Assign DisplayName="変数の値を設定" sap:VirtualizedContainerService.HintSize="479,170" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                            <Assign.To>
+                                              <OutArgument x:TypeArguments="x:Object">[CurrentRow("入力結果")]</OutArgument>
+                                            </Assign.To>
+                                            <Assign.Value>
+                                              <InArgument x:TypeArguments="x:String">["検収済み"]</InArgument>
+                                            </Assign.Value>
+                                          </Assign>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                    <Assign DisplayName="検収済みか判定する変数の初期化" sap:VirtualizedContainerService.HintSize="515,170" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                      <Assign.To>
+                                        <OutArgument x:TypeArguments="x:String">[str検収済み]</OutArgument>
+                                      </Assign.To>
+                                      <Assign.Value>
+                                        <InArgument x:TypeArguments="x:String">[""]</InArgument>
+                                      </Assign.Value>
+                                    </Assign>
+                                  </Sequence>
+                                </ActivityAction>
+                              </ui:ForEachRow.Body>
+                            </ui:ForEachRow>
+                          </Sequence>
+                        </ActivityAction>
+                      </uix:NApplicationCard.Body>
+                      <uix:NApplicationCard.OCREngine>
+                        <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+                          <ActivityFunc.Argument>
+                            <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+                          </ActivityFunc.Argument>
+                        </ActivityFunc>
+                      </uix:NApplicationCard.OCREngine>
+                      <uix:NApplicationCard.TargetApp>
+                        <uix:TargetApp Area="-8, -8, 1936, 1048" BrowserType="Chrome" ContentHash="Lko1txMBe0m5bM79yZ8Ilg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAMCSURBVFhH7VdLTJNBEO7ZxIOJMd704MHoRU94MUYT402PAvIIggaIz0RACEh8xCCCGokGPEChVLGloLwLodACWqQ0UEkoLZZXCZLQ8irhITLmmz//0lLP7aVfMunM7uzMt7sz2/yKli866u5opW9GA5l7jSER5EJO5FZAsVkHyOUcI/f0ZEgEuZATuRVggwGvx0Mb6+shEeRCTuRW4EjAChOhAnIhJ3JHCEQIRAgoUrJ1tO+qMiwSlawmhamrmy6la4ImITEZjVTXbKf4h81sH41TUWGpmeVkolr4Qc97ZSKlxkYlFRa6mF4bFOt8qpYqPg9Tq8FFRR/66XBsFY/zFQxY7HQ8oTpgARx8a1t8ZHPza7Q/WkmJ2S1sb25t06GYSvbLf9Mj/GRsb+/QgwKDiJWWr+c1/lDXjewSwH10Gp0BBLB7f1y+W8+7A6y23+yDncjwLm3Q+MSisEHqyDUVnUhQ06pPItjdN0VOl+QzMbUUSACF8a5yUBAo9gsOwO4xz7BeXjNMV+7V086ONFemstKBaGnds5I+sQZX9+i1ifXZOR/7lCilTQyNzAcTQMDUfD1PdPZMsqNnUeoOs2WWVlY3Wb/1uJ0a9A7WLUNzASeHHcu4ntNCje1O1vVdLtZnZlfYrtbtuYK9BBa8UuKXZWb+lXcLnEr6SKOOBdbfV+2eGuRGXhuPb/35y3U17ZYSthlcuwGI6P7zzmAC8hWcS9UKxzMpNeLegGn3MvvYnR62+364RfILaVo+agBFdjrpk1iXUWCgqtqfwo5Krgkk4F+EWYVd7ITqh407l/G1zcFjuia7GBsb91Jvv5t3DfyaXKJj8dV0+0kH28srm9xFOUVGtuW4gsDeNtQ2jLIjehZ2bGaTSJb5Qmqvszc1oj78geKSd4e+B0zfZ9jGmwLIcZnA/x6i3GITlaqsFJfVxDbY45Gp0NjoYLTU/xAc8dvyAS6w2sZRuvO0g33leZwk4qTktrKNjvCPywTC/hSH/c8oQiBCIEIg7J9mYf84Dffn+T/Ex9YLKsZCuAAAAABJRU5ErkJggg==" InformativeScreenshot="952e5a90b3b8639d67f3a4680f04a242.jpg" Reference="fW6ShiAlQku33kVnKFGocA/RoxT3JCRPkypBbdf1CY0DQ" Selector="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='TECHS-S NOA' /&gt;" Url="https://amvrhxrnnzzzpngpv.techs-s-noa.com/Home/" Version="V2">
+                          <uix:TargetApp.Arguments>
+                            <InArgument x:TypeArguments="x:String" />
+                          </uix:TargetApp.Arguments>
+                          <uix:TargetApp.WorkingDirectory>
+                            <InArgument x:TypeArguments="x:String" />
+                          </uix:TargetApp.WorkingDirectory>
+                        </uix:TargetApp>
+                      </uix:NApplicationCard.TargetApp>
+                    </uix:NApplicationCard>
+                    <Sequence DisplayName="シーケンス" sap:VirtualizedContainerService.HintSize="587,113" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </Sequence>
+                  </Sequence>
+                  <FlowStep.Next>
+                    <FlowStep x:Name="__ReferenceID5">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <av:Point x:Key="ShapeLocation">585,575</av:Point>
+                          <av:Size x:Key="ShapeSize">110,70</av:Size>
+                          <av:PointCollection x:Key="ConnectorLocation">695,610 1100,610 1100,195</av:PointCollection>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <t:TECHS_NOAログアウト DisplayName="TECHS-NOAログアウト" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="TECHS_NOAログアウト_1" ui_TECHSNOA="[ui_TECHSNOAブラウザ]">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </t:TECHS_NOAログアウト>
+                      <FlowStep.Next>
+                        <FlowStep x:Name="__ReferenceID0">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <av:Point x:Key="ShapeLocation">1045,125</av:Point>
+                              <av:Size x:Key="ShapeSize">110,70</av:Size>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Sequence DisplayName="処理終了" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_1">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:Int32" Name="intデータ数" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:MultipleAssign DisplayName="複数代入" sap:VirtualizedContainerService.HintSize="479,171" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+                              <ui:MultipleAssign.AssignOperations>
+                                <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                                    <ui:AssignOperation.To>
+                                      <OutArgument x:TypeArguments="x:Int32">[intデータ数]</OutArgument>
+                                    </ui:AssignOperation.To>
+                                    <ui:AssignOperation.Value>
+                                      <InArgument x:TypeArguments="x:Int32">[dt照合OK.RowCount]</InArgument>
+                                    </ui:AssignOperation.Value>
+                                  </ui:AssignOperation>
+                                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                                    <ui:AssignOperation.To>
+                                      <OutArgument x:TypeArguments="x:String">[str処理結果]</OutArgument>
+                                    </ui:AssignOperation.To>
+                                    <ui:AssignOperation.Value>
+                                      <InArgument x:TypeArguments="x:String">["入力数/データ数：" &amp; int入力数.ToString &amp; "/" &amp; intデータ数.ToString]</InArgument>
+                                    </ui:AssignOperation.Value>
+                                  </ui:AssignOperation>
+                                </scg:List>
+                              </ui:MultipleAssign.AssignOperations>
+                            </ui:MultipleAssign>
+                          </Sequence>
+                        </FlowStep>
+                      </FlowStep.Next>
+                    </FlowStep>
+                  </FlowStep.Next>
+                </FlowStep>
+              </FlowDecision.True>
+              <FlowDecision.False>
+                <FlowStep x:Name="__ReferenceID3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <av:Point x:Key="ShapeLocation">785,345</av:Point>
+                      <av:Size x:Key="ShapeSize">110,70</av:Size>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Sequence DisplayName="ログイン失敗のエラーメッセージ" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <共:エラーメッセージ表示 エラー内容="{x:Null}" sap:VirtualizedContainerService.HintSize="416,218" sap2010:WorkflowViewState.IdRef="エラーメッセージ表示_1" errBRE="[errBRE]" isメッセージを出すか="True" />
+                  </Sequence>
+                </FlowStep>
+              </FlowDecision.False>
+            </FlowDecision>
+          </FlowStep.Next>
+        </FlowStep>
+      </FlowDecision.True>
+      <FlowDecision.False>
+        <x:Reference>__ReferenceID0</x:Reference>
+      </FlowDecision.False>
+    </FlowDecision>
+    <x:Reference>__ReferenceID1</x:Reference>
+    <x:Reference>__ReferenceID0</x:Reference>
+    <x:Reference>__ReferenceID2</x:Reference>
+    <x:Reference>__ReferenceID3</x:Reference>
+    <x:Reference>__ReferenceID4</x:Reference>
+    <x:Reference>__ReferenceID5</x:Reference>
+  </Flowchart>
+</Activity>

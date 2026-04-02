@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vjeoaF0smECeHBKhrbdqZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="dc3a21d3-ba50-4b3a-acb9-cc6b9a5b3127" CvElementArea="1737, 177, 154, 38" CvTextArea="1800, 189, 55, 19" CvTextArgument="29R(R)" CvType="Button" DesignTimeRectangle="1739, 180, 150, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ts-Button-Main' parentid='bizHeaderArea' tag='BUTTON' /&gt;" Guid="07a69afe-6d33-414a-a65c-20ab8dfd1cd9" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cb1429c39206' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001_DeliInfo_00_Grid$CostSecCd$0$' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f59840370d8ea1a26ca04c1578c33bc2.jpg" xmlns="">0DhJsjxhM7EqY85DahXxUcw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
