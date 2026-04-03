@@ -123,11 +123,7 @@
   </TextExpression.ReferencesForImplementation>
   <Flowchart DisplayName="NOA検収入力" sap:VirtualizedContainerService.HintSize="1109,692" sap2010:WorkflowViewState.IdRef="Flowchart_1">
     <Flowchart.Variables>
-      <Variable x:TypeArguments="x:Int32" Name="int入力数">
-        <Variable.Default>
-          <Literal x:TypeArguments="x:Int32" />
-        </Variable.Default>
-      </Variable>
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="int入力数" />
       <Variable x:TypeArguments="ui:UiElement" Name="ui_TECHSNOAブラウザ" />
     </Flowchart.Variables>
     <sap:WorkflowViewStateService.ViewState>
@@ -179,15 +175,15 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
               <FlowDecision.True>
-                <FlowStep x:Name="__ReferenceID4">
+                <FlowStep x:Name="__ReferenceID4" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <av:Point x:Key="ShapeLocation">585,455</av:Point>
                       <av:Size x:Key="ShapeSize">110,70</av:Size>
-                      <av:PointCollection x:Key="ConnectorLocation">640,525 640,575</av:PointCollection>
+                      <av:PointCollection x:Key="ConnectorLocation">640,525 640,555 500,555 500,575</av:PointCollection>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <Sequence DisplayName="検収入力" sap:VirtualizedContainerService.HintSize="621,5596" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <Sequence DisplayName="検収入力" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_3">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="x:String" Name="str前月末日" />
                       <Variable x:TypeArguments="s:DateTime" Name="date今月1日" />
@@ -349,7 +345,7 @@
                                       <uix:NTypeInto.Target>
                                         <uix:TargetAnchorable BrowserURL="amvrhxrnnzzzpngpv.techs-s-noa.com/Home" CVScreenId="7924e5aa-f795-4d0c-ade3-c8da05422b37" ContentHash="P0CsghBc-kyTchw8uFLtbg" CvElementArea="229, 264, 100, 28" CvType="InputBox" DesignTimeRectangle="231, 265, 98, 26" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='12' tag='INPUT' type='text' class='ts-Input ts-Date ts-Required hasDatepicker' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a458df0d-055e-4658-9170-e43354f14040" InformativeScreenshot="8ad990bd115c1e5bf1c014bdb5fef176.jpg" IsResponsive="True" Reference="fW6ShiAlQku33kVnKFGocA/WQAE_tocCEuOVnNcyJmF_A" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='19cd560485712f' title='仕入入力-TECHS-S NOA　　　　　　　　　　　　　　　　　　　　　-$IME$OFF$m0504001-DeliPersonCd-00-Input$DeliPersonCd$0$' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                           <uix:TargetAnchorable.Anchors>
-                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                                               <uix:Target CVScreenId="7924e5aa-f795-4d0c-ade3-c8da05422b37" CvTextArea="89, 269, 62, 17" CvTextArgument="MAB d" CvType="Text" DesignTimeRectangle="87, 264, 140, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='納入日' tag='LABEL' type='' class='ts-Label ts-Key-Group' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='納入日&amp;#xA;必' /&gt;" Guid="93362bd0-ddaa-4ccc-991d-3d56e83712c9" SearchSteps="FuzzySelector, CV" />
                                             </scg:List>
                                           </uix:TargetAnchorable.Anchors>
@@ -550,12 +546,12 @@
                     <FlowStep x:Name="__ReferenceID5">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                          <av:Point x:Key="ShapeLocation">585,575</av:Point>
+                          <av:Point x:Key="ShapeLocation">445,575</av:Point>
                           <av:Size x:Key="ShapeSize">110,70</av:Size>
-                          <av:PointCollection x:Key="ConnectorLocation">695,610 1100,610 1100,195</av:PointCollection>
+                          <av:PointCollection x:Key="ConnectorLocation">555,610 1100,610 1100,195</av:PointCollection>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <t:TECHS_NOAログアウト DisplayName="TECHS-NOAログアウト" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="TECHS_NOAログアウト_1" ui_TECHSNOA="[ui_TECHSNOAブラウザ]">
+                      <t:TECHS_NOAログアウト DisplayName="TECHS-NOAログアウト" sap:VirtualizedContainerService.HintSize="334,91" sap2010:WorkflowViewState.IdRef="TECHS_NOAログアウト_1" ui_TECHSNOAブラウザ="[ui_TECHSNOAブラウザ]">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>

@@ -4,7 +4,7 @@
   "description": "空のプロジェクトです。",
   "main": "Main.xaml",
   "dependencies": {
-    "TECHS-NOA操作": "[1.1.1]",
+    "TECHS-NOA操作": "[1.1.6]",
     "UiPath.Excel.Activities": "[3.4.1]",
     "UiPath.GSuite.Activities": "[3.6.10]",
     "UiPath.Mail.Activities": "[2.6.10]",
